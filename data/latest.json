@@ -1,202 +1,59 @@
 {
   "date": "2026-12-13",
-  "title": "NDA Current Affairs Update - December 13, 2026",
-  "intro": "Daily curated current affairs updates for NDA aspirants based on official news sources for December 13, 2026.",
+  "title": "NDA Current Affairs Digest - December 13, 2026",
+  "intro": "Selected national, international, defence, and science news updates relevant to NDA aspirants for December 13, 2026.",
   "items": [
     {
-      "headline_en": "China's new engineering breakthrough in Tibet dam construction and its implications for India",
-      "summary_en": "China has achieved a significant engineering breakthrough in constructing a massive dam in Tibet. This development raises strategic and ecological concerns for India, particularly regarding downstream water flows in Arunachal Pradesh.",
-      "summary_hi": "चीन ने तिब्बत में एक बड़े बांध के निर्माण में एक महत्वपूर्ण इंजीनियरिंग सफलता हासिल की है। इस विकास से भारत के लिए रणनीतिक और पारिस्थितिक चिंताएं पैदा होती हैं, विशेष रूप से अरुणाचल प्रदेश में नीचे की ओर पानी के प्रवाह के संबंध में।",
-      "exam_point": "Dam construction in Tibet by China impacts downstream water security in India, especially affecting Arunachal Pradesh.",
+      "headline_en": "India and Canada Conclude Major Trade Deal with Tariff Reductions on 95% Goods",
+      "summary_en": "India and Canada have concluded a comprehensive trade agreement featuring farm tariff concessions and investment pledges. The pact will see tariffs reduced on 95 percent of goods, creating new export opportunities in sectors like gems and jewellery. Both nations also announced a new task force on transnational crime.",
+      "summary_hi": "भारत और कनाडा ने कृषि टैरिफ रियायतें और निवेश प्रतिबद्धताओं के साथ एक प्रमुख व्यापार समझौते को अंतिम रूप दिया है, जिसमें 95 प्रतिशत वस्तुओं पर टैरिफ कम किए जाएंगे।",
+      "exam_point": "India-Canada trade deal reduces tariffs on 95% of goods and establishes a task force on transnational crime.",
+      "category": "International Relations",
+      "priority": "Must Know",
+      "source_name": "Google News India",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbVNmLUJjUUJFcHdEVEVDQ3JFRWtFNEZRUHpXUTRRWnZNRXhNMmxsRExFMXhsZkVGeVk4STA3d2JNaFpYbmxydHI5MDBXMm9IOHJxVWF6LWNRUktuU21fY1RSMWJ4cVJVc1loeFdrUTVWVzEtNWlNY3VxaFY3cmxzUTVZbG8wMERUUmVmS3RPa2lHd2NwMzB6amllclUwSkXSAaQBQVVfeXFMTUkzcUdIMnk3bTFxTHQyM0MzMVFMU1hUU0ZBQ1VlNW1ncV9FdVVIcjhBYW11c25UZHZOQzFTaTQ0RXFFTFZoSFNBdVJUaXFTa1dGZXZqRUIwNkQwV3pnU3ZkODEtWGJGdWRrejdoSTFYWnk3aVN1N1JzUXFJeHlIdGctQ1RVcnZMeU04Tl9qMG5kX0h6RUNTM3Y1eUVfdlg4VUw5dEU?oc=5",
+      "image_url": ""
+    },
+    {
+      "headline_en": "Navy Chief Announces Construction of Two Nuclear-Powered Attack Submarines for Indian Ocean Region",
+      "summary_en": "The Navy Chief announced that India is currently building two fast and mobile nuclear-powered attack submarines to bolster security in the Indian Ocean Region (IOR). He also warned that countries aiding foreign military forces in a conflict will be treated as hostile.",
+      "summary_hi": "नौसेना प्रमुख ने घोषणा की कि हिंद महासागर क्षेत्र में सुरक्षा बढ़ाने के लिए भारत दो परमाणु संचालित हमलावर पनडुब्बियों का निर्माण कर रहा है।",
+      "exam_point": "India is constructing two nuclear-powered attack submarines tailored for the Indian Ocean Region.",
       "category": "Defence",
       "priority": "Must Know",
-      "source_name": "Indian Express Explained",
-      "source_url": "https://indianexpress.com/article/explained/china-dam-tibet-arunachal-breakthrough-impact-india-11004064/",
+      "source_name": "Google News India",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPOG5fLTdzZkhVMGJFX1FucHBmV0p0QnZHVUpKQVNfeXZsMUplbXgxM1FVQ0NNRXJyOXdabjA0OVFjSlUxYnRRYXNJX09YNnQyOXNGazNVaEZtWFBKTUNzZzE3bEJpLWFUandzYUNteUtlTExBc2F3b1BONDllNW5la2kySUdGUmNmMHByOTZHTjFodDdfaFh3ZlF5QmpYSks5V3BYa2wtal9uWTV5a3l6S2dBRnRxdE1SYVNVU2xMNGhpT0RtLWFFS3EwX0wxbjJ5RmFoZlNZYXZuR3gtWkdObUktYU1sekNZVHk0RlRPN1d2UXdkZE9mLU5wcFUwemhrXzJTMkY5UWxXRTQ?oc=5",
       "image_url": ""
     },
     {
-      "headline_en": "Commemorating 25 years of the 2001 Indian Parliament attacks",
-      "summary_en": "India marks 25 years since the infamous 2001 Parliament attacks by terrorists. The timeline highlights how security was breached and the subsequent measures taken to strengthen national security.",
-      "summary_hi": "भारत 2001 के कुख्यात संसद हमलों के 25 साल पूरे होने का जश्न मना रहा है। यह समयरेखा इस बात पर प्रकाश डालती है कि सुरक्षा में कैसे सेंध लगाई गई थी और राष्ट्रीय सुरक्षा को मजबूत करने के लिए बाद में क्या उपाय किए गए।",
-      "exam_point": "The Indian Parliament attack took place in December 2001, prompting massive overhauls in national security and counter-terrorism protocols.",
-      "category": "National",
+      "headline_en": "Defence Minister Rajnath Singh to Unveil Military Drone Technology Hub at IIT Kanpur",
+      "summary_en": "Defence Minister Rajnath Singh is set to inaugurate India's first military drone technology hub at IIT Kanpur. The initiative aims to significantly boost indigenous defence manufacturing and technological capabilities in unmanned aerial systems.",
+      "summary_hi": "रक्षा मंत्री राजनाथ सिंह आईआईटी कानपुर में भारत के पहले सैन्य ड्रोन प्रौद्योगिकी केंद्र का अनावरण करने के लिए तैयार हैं।",
+      "exam_point": "India's first military drone technology hub is established at IIT Kanpur.",
+      "category": "Defence",
       "priority": "Must Know",
-      "source_name": "Indian Express Explained",
-      "source_url": "https://indianexpress.com/article/explained/25-years-parliament-attack-timeline-pakistan-11003824/",
+      "source_name": "Google News Defence",
+      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbXlPcmtzSTI2SmxRM2toTG5wa1Jva1MxRTRER1BvYVh1bTNFZGdaRmFjUkFwczUwaTU3MFNnay00d1paUjRSUFFRc1NfSWZfWC1PQUYwc0ZFX2Z1U0Z4UWVXaWpkd19RbU9kc2paRzlkTHd4dW9FWGRMdXhqOHBVa0VXNjBSaU5MTlRxUkJuTUxNTnp3LTJOWURlNG42OHBMbGZtcXM4NmtvNDVNM2l5YW9xb3EyUFRjT0k1Y0t0ZFVRYWlUOUp0SjNtQ3pQX29RZDFZYk1MWldyRFdnbUtxNmFmemTSAeoBQVVfeXFMTzdsR3BrYjU2Y25tOUJnUlZIZ1hIeXFDeHRlWTZSRWlBTC1JT25hN1VYbC0tZjVHM193Um5CRW9yWGtScGpWcGtkc25nS2dXaG9ZeWVHRzNLN3lTRS1TVjRHRnVkbWFWbW9wbEtzdjRpbzhyTXRfRVlYTzdXQVFka3pIUWgtVWZGZXVaUG9zNjZpRDFrajdvZ3RtYTZHR3pvckZ3OWRWUkgzWU5RaFk1dWJXNTRzMm5sNmp2WUZUTWYyNnJpVjM5dUI2OGNJVWhsSVRNZWcyS052MEc0WlRBbkVfa0ozRVR5TmFR?oc=5",
       "image_url": ""
     },
     {
-      "headline_en": "India-Canada trade deal details: Tariff gains and agricultural concessions",
-      "summary_en": "A new trade deal between India and Canada outlines mutual gains on tariffs and agricultural concessions. Experts are analyzing both the economic benefits and the remaining unknown factors of the agreement.",
-      "summary_hi": "भारत और कनाडा के बीच एक नए व्यापार समझौते में टैरिफ और कृषि रियायतों पर आपसी लाभ की रूपरेखा तैयार की गई है। विशेषज्ञ समझौते के आर्थिक लाभों और शेष अज्ञात कारकों दोनों का विश्लेषण कर रहे हैं।",
-      "exam_point": "India and Canada bilateral trade agreements focus on tariff reductions and agricultural market access.",
-      "category": "National",
+      "headline_en": "ISRO Prepares for GSLV-F18/NVS-03 Navigation Satellite Mission",
+      "summary_en": "The Indian Space Research Organisation (ISRO) is advancing preparations for the GSLV-F18/NVS-03 mission. This mission aims to deploy a crucial navigation satellite to strengthen India's indigenous satellite navigation infrastructure.",
+      "summary_hi": "भारतीय अंतरिक्ष अनुसंधान संगठन (इसरो) GSLV-F18/NVS-03 नेविगेशन उपग्रह मिशन की तैयारियों को आगे बढ़ा रहा है।",
+      "exam_point": "GSLV-F18/NVS-03 is an ISRO mission designated for launching a navigation satellite.",
+      "category": "Science",
       "priority": "Should Know",
-      "source_name": "Indian Express Explained",
-      "source_url": "https://indianexpress.com/article/explained/explained-economics/the-india-canada-trade-deal-gains-on-tariffs-unknowns-11003747/",
-      "image_url": ""
-    },
-    {
-      "headline_en": "South Indian states control population growth while northern states lag behind",
-      "summary_en": "An analysis explores the socio-economic and demographic reasons behind southern Indian states successfully controlling population growth compared to their northern counterparts. Lower fertility rates in the south contrast sharply with northern trends.",
-      "summary_hi": "एक विश्लेषण उन सामाजिक-आर्थिक और जनसांख्यिकीय कारणों की पड़ताल करता है जिनके कारण दक्षिणी भारतीय राज्यों ने अपने उत्तरी समकक्षों की तुलना में जनसंख्या वृद्धि को सफलतापूर्वक नियंत्रित किया है। दक्षिण में कम प्रजनन दर उत्तरी रुझानों के विपरीत है।",
-      "exam_point": "Demographic divergence between southern and northern Indian states impacts resource allocation and policy planning.",
-      "category": "National",
-      "priority": "Should Know",
-      "source_name": "Indian Express Explained",
-      "source_url": "https://indianexpress.com/article/explained/south-india-population-control-faster-reasons-north-comparison-11004197/",
-      "image_url": ""
-    },
-    {
-      "headline_en": "Gujarat High Court rules on Muslim widow's guardianship of minor's property",
-      "summary_en": "The Gujarat High Court delivered a significant legal ruling regarding whether a Muslim widow qualifies as the legal guardian of her minor child's property under personal law. The case highlights intricacies in personal law guardianship provisions.",
-      "summary_hi": "गुजरात उच्च न्यायालय ने एक महत्वपूर्ण कानूनी फैसला सुनाया है कि क्या मुस्लिम विधवा व्यक्तिगत कानून के तहत अपने नाबालिग बच्चे की संपत्ति की कानूनी संरक्षक के रूप में योग्य है।",
-      "exam_point": "Under Muslim personal law, a mother's right as a legal guardian of a minor's property has specific legal boundaries as adjudicated by high courts.",
-      "category": "National",
-      "priority": "Should Know",
-      "source_name": "Indian Express Explained",
-      "source_url": "https://indianexpress.com/article/explained/explained-law/mother-guardian-minor-property-muslim-personal-law-gujarat-hc-11003133/",
+      "source_name": "Google News Science",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZmp5VlhGQW8zeE8wNktJMFBCb3NNMVkwU3NZME5WQ24yQ0FpdHlTaUhINDFCT3VhMEhfaDJuWkZnbndEYVl2VjlfUWhucXl5V3VhMWpxMU1ZYmFld2laMTNYcG52Rjc4R1JHc0RxbG9BNlhSUlRlZUdveU9iZVF0SU5tX2lneHc?oc=5",
       "image_url": ""
     }
   ],
-  "mcqs": [
-    {
-      "question_en": "Where is China constructing the major dam that recently achieved an engineering breakthrough of strategic concern to India?",
-      "question_hi": "चीन उस प्रमुख बांध का निर्माण कहाँ कर रहा है जिसने हाल ही में भारत के लिए रणनीतिक चिंता का विषय बनने वाली इंजीनियरिंग सफलता हासिल की है?",
-      "options": [
-        "Xinjiang",
-        "Tibet",
-        "Sichuan",
-        "Qinghai"
-      ],
-      "answer": "Tibet",
-      "explanation_en": "China is constructing the dam in Tibet, raising downstream ecological and security concerns for India, especially regarding Arunachal Pradesh.",
-      "explanation_hi": "चीन तिब्बत में बांध का निर्माण कर रहा है, जिससे भारत के लिए नीचे की ओर पारिस्थितिक और सुरक्षा संबंधी चिंताएं बढ़ रही हैं।"
-    },
-    {
-      "question_en": "The Indian Parliament attacks, which marked 25 years of remembrance, took place in which year?",
-      "question_hi": "भारतीय संसद पर हमले, जिनकी याद में 25 वर्ष पूरे हुए, किस वर्ष हुए थे?",
-      "options": [
-        "1999",
-        "2001",
-        "2003",
-        "2005"
-      ],
-      "answer": "2001",
-      "explanation_en": "The Indian Parliament attack occurred in December 2001, prompting major security overhauls.",
-      "explanation_hi": "भारतीय संसद पर हमला दिसंबर 2001 में हुआ था, जिसके कारण बड़े पैमाने पर सुरक्षा ओवरहाल किए गए।"
-    },
-    {
-      "question_en": "Which region's states were analyzed for successfully controlling population growth faster compared to the other region?",
-      "question_hi": "दूसरे क्षेत्र की तुलना में तेजी से जनसंख्या वृद्धि को सफलतापूर्वक नियंत्रित करने के लिए किस क्षेत्र के राज्यों का विश्लेषण किया गया?",
-      "options": [
-        "South India",
-        "North-East India",
-        "Western India",
-        "Central India"
-      ],
-      "answer": "South India",
-      "explanation_en": "South Indian states have managed to control population growth and lower fertility rates faster than northern states.",
-      "explanation_hi": "दक्षिणी भारतीय राज्यों ने उत्तरी राज्यों की तुलना में तेजी से जनसंख्या वृद्धि को नियंत्रित करने और प्रजनन दर को कम करने में सफलता प्राप्त की है।"
-    },
-    {
-      "question_en": "Which High Court recently delivered a ruling regarding a Muslim widow's legal guardianship of a minor's property?",
-      "question_hi": "किस उच्च न्यायालय ने हाल ही में एक नाबालिग की संपत्ति पर मुस्लिम विधवा की कानूनी guardianship के संबंध में फैसला सुनाया है?",
-      "options": [
-        "Delhi High Court",
-        "Gujarat High Court",
-        "Bombay High Court",
-        "Kerala High Court"
-      ],
-      "answer": "Gujarat High Court",
-      "explanation_en": "The Gujarat High Court delivered the ruling on a Muslim widow's status as a legal guardian of a minor's property under personal law.",
-      "explanation_hi": "गुजरात उच्च न्यायालय ने व्यक्तिगत कानून के तहत नाबालिग की संपत्ति के कानूनी संरक्षक के रूप में मुस्लिम विधवा की स्थिति पर फैसला सुनाया।"
-    },
-    {
-      "question_en": "Which country recently signed a trade deal with India focusing on tariff gains and agricultural concessions as reported in December 2026?",
-      "question_hi": "दिसंबर 2006 में रिपोर्ट किए गए टैरिफ लाभ और कृषि रियाאותों पर केंद्रित किस देश ने हाल ही में भारत के साथ व्यापार समझौते पर हस्ताक्षर किए?",
-      "options": [
-        "Australia",
-        "Canada",
-        "UK",
-        "USA"
-      ],
-      "answer": "Canada",
-      "explanation_en": "India and Canada entered into a trade deal with gains on tariffs and agricultural concessions.",
-      "explanation_hi": "भारत और कनाडा ने टैरिफ और कृषि रियायतों पर लाभ के साथ एक व्यापार समझौते में प्रवेश किया।"
-    },
-    {
-      "question_en": "China's dam project in Tibet primarily raises downstream water security concerns for which Indian state?",
-      "question_hi": "तिब्बत में चीन की बांध परियोजना मुख्य रूप से किस भारतीय राज्य के लिए नीचे की ओर पानी की सुरक्षा की चिंता पैदा करती है?",
-      "options": [
-        "Sikkim",
-        "Arunachal Pradesh",
-        "Uttarakhand",
-        "Himachal Pradesh"
-      ],
-      "answer": "Arunachal Pradesh",
-      "explanation_en": "The engineering breakthrough on the Tibet dam impacts downstream flows into Arunachal Pradesh.",
-      "explanation_hi": "तिब्बत बांध पर इंजीनियरिंग सफलता अरुणाचल प्रदेश में नीचे की ओर प्रवाह को प्रभावित करती है।"
-    },
-    {
-      "question_en": "What was a major focus of the India-Canada trade deal discussed in December 2026?",
-      "question_hi": "दिसंबर 2026 में चर्चा किए गए भारत-कनाडा व्यापार समझौते का मुख्य फोकस क्या था?",
-      "options": [
-        "Defense procurement",
-        "Tariff gains and agri concessions",
-        "Space technology transfer",
-        "Maritime security pact"
-      ],
-      "answer": "Tariff gains and agri concessions",
-      "explanation_en": "The trade deal features gains on tariffs and agricultural concessions.",
-      "explanation_hi": "व्यापार समझौते में टैरिफ और कृषि रियायतों पर लाभ शामिल हैं।"
-    },
-    {
-      "question_en": "The demographic comparison regarding population control highlighted a divergence between which parts of India?",
-      "question_hi": "जनसंख्या नियंत्रण के संबंध में जनसांख्यिकीय तुलना ने भारत के किन हिस्सों के बीच अंतर को उजागर किया?",
-      "options": [
-        "East and West India",
-        "South and North India",
-        "Central and Coastal India",
-        "North-East and South India"
-      ],
-      "answer": "South and North India",
-      "explanation_en": "The analysis focused on how southern states controlled population growth while northern states lagged.",
-      "explanation_hi": "विश्लेषण इस बात पर केंद्रित था कि दक्षिणी राज्यों ने जनसंख्या वृद्धि को कैसे नियंत्रित किया जबकि उत्तरी राज्य पीछे रह गए।"
-    },
-    {
-      "question_en": "Under Muslim personal law, the Gujarat High Court case discussed the legal guardianship rights of whom?",
-      "question_hi": "मुस्लिम व्यक्तिगत कानून के तहत, गुजरात उच्च न्यायालय के मामले में किसकी कानूनी guardianship अधिकारों पर चर्चा की गई?",
-      "options": [
-        "Muslim widow over minor's property",
-        "Grandfather over minor's custody",
-        "Uncle over agricultural land",
-        "Elder brother over business assets"
-      ],
-      "answer": "Muslim widow over minor's property",
-      "explanation_en": "The ruling addressed whether a Muslim widow is the legal guardian of a minor's property.",
-      "explanation_hi": "इस फैसले में इस बात पर ध्यान दिया गया कि क्या मुस्लिम विधवा नाबालिग की संपत्ति की कानूनी संरक्षक है।"
-    },
-    {
-      "question_en": "How many years have passed since the 2001 Parliament attacks as of December 2026?",
-      "question_hi": "दिसंबर 2026 तक 2001 के संसद हमलों को कितने वर्ष बीत चुके हैं?",
-      "options": [
-        "20 years",
-        "25 years",
-        "30 years",
-        "15 years"
-      ],
-      "answer": "25 years",
-      "explanation_en": "December 2026 marks 25 years since the 2001 Parliament attacks.",
-      "explanation_hi": "दिसंबर 2026 में 2001 के संसद हमलों के 25 वर्ष पूरे हो गए हैं।"
-    }
-  ],
+  "mcqs": [],
   "sources": [
-    "https://indianexpress.com/article/explained/china-dam-tibet-arunachal-breakthrough-impact-india-11004064/",
-    "https://indianexpress.com/article/explained/25-years-parliament-attack-timeline-pakistan-11003824/",
-    "https://indianexpress.com/article/explained/explained-economics/the-india-canada-trade-deal-gains-on-tariffs-unknowns-11003747/",
-    "https://indianexpress.com/article/explained/south-india-population-control-faster-reasons-north-comparison-11004197/",
-    "https://indianexpress.com/article/explained/explained-law/mother-guardian-minor-property-muslim-personal-law-gujarat-hc-11003133/"
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbVNmLUJjUUJFcHdEVEVDQ3JFRWtFNEZRUHpXUTRRWnZNRXhNMmxsRExFMXhsZkVGeVk4STA3d2JNaFpYbmxydHI5MDBXMm9IOHJxVWF6LWNRUktuU21fY1RSMWJ4cVJVc1loeFdrUTVWVzEtNWlNY3VxaFY3cmxzUTVZbG8wMERUUmVmS3RPa2lHd2NwMzB6amllclUwSkXSAaQBQVVfeXFMTUkzcUdIMnk3bTFxTHQyM0MzMVFMU1hUU0ZBQ1VlNW1ncV9FdVVIcjhBYW11c25UZHZOQzFTaTQ0RXFFTFZoSFNBdVJUaXFTa1dGZXZqRUIwNkQwV3pnU3ZkODEtWGJGdWRrejdoSTFYWnk3aVN1N1JzUXFJeHlIdGctQ1RVcnZMeU04Tl9qMG5kX0h6RUNTM3Y1eUVfdlg4VUw5dEU?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPOG5fLTdzZkhVMGJFX1FucHBmV0p0QnZHVUpKQVNfeXZsMUplbXgxM1FVQ0NNRXJyOXdabjA0OVFjSlUxYnRRYXNJX09YNnQyOXNGazNVaEZtWFBKTUNzZzE3bEJpLWFUandzYUNteUtlTExBc2F3b1BONDllNW5la2kySUdGUmNmMHByOTZHTjFodDdfaFh3ZlF5QmpYSks5V3BYa2wtal9uWTV5a3l6S2dBRnRxdE1SYVNVU2xMNGhpT0RtLWFFS3EwX0wxbjJ5RmFoZlNZYXZuR3gtWkdObUktYU1sekNZVHk0RlRPN1d2UXdkZE9mLU5wcFUwemhrXzJTMkY5UWxXRTQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbXlPcmtzSTI2SmxRM2toTG5wa1Jva1MxRTRER1BvYVh1bTNFZGdaRmFjUkFwczUwaTU3MFNnay00d1paUjRSUFFRc1NfSWZfWC1PQUYwc0ZFX2Z1U0Z4UWVXaWpkd19RbU9kc2paRzlkTHd4dW9FWGRMdXhqOHBVa0VXNjBSaU5MTlRxUkJuTUxNTnp3LTJOWURlNG42OHBMbGZtcXM4NmtvNDVNM2l5YW9xb3EyUFRjT0k1Y0t0ZFVRYWlUOUp0SjNtQ3pQX29RZDFZYk1MWldyRFdnbUtxNmFmemTSAeoBQVVfeXFMTzdsR3BrYjU2Y25tOUJnUlZIZ1hIeXFDeHRlWTZSRWlBTC1JT25hN1VYbC0tZjVHM193Um5CRW9yWGtScGpWcGtkc25nS2dXaG9ZeWVHRzNLN3lTRS1TVjRHRnVkbWFWbW9wbEtzdjRpbzhyTXRfRVlYTzdXQVFka3pIUWgtVWZGZXVaUG9zNjZpRDFrajdvZ3RtYTZHR3pvckZ3OWRWUkgzWU5RaFk1dWJXNTRzMm5sNmp2WUZUTWYyNnJpVjM5dUI2OGNJVWhsSVRNZWcyS052MEc0WlRBbkVfa0ozRVR5TmFR?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZmp5VlhGQW8zeE8wNktJMFBCb3NNMVkwU3NZME5WQ24yQ0FpdHlTaUhINDFCT3VhMEhfaDJuWkZnbndEYVl2VjlfUWhucXl5V3VhMWpxMU1ZYmFld2laMTNYcG52Rjc4R1JHc0RxbG9BNlhSUlRlZUdveU9iZVF0SU5tX2lneHc?oc=5"
   ],
-  "updated_at": "2026-12-14T08:22:18.512235+00:00"
+  "updated_at": "2026-12-14T08:26:03.521498+00:00"
 }
