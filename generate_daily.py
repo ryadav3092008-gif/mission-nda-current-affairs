@@ -2,7 +2,7 @@
 Requires GEMINI_API_KEY in the environment (never commit the key)."""
 import os, json, re, urllib.request, urllib.error
 from datetime import datetime, timedelta, timezone
-from email.utils import parsedate_to_datetime
+from zoneinfo import ZoneInfo
 import feedparser
 
 FEEDS = [
@@ -17,10 +17,12 @@ FEEDS = [
 MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
 API_URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
 OUT = os.path.join(os.path.dirname(__file__), "data", "latest.json")
+IST = ZoneInfo("Asia/Kolkata")
+TARGET_DATE = (datetime.now(IST).date() - timedelta(days=1)).isoformat()
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 
 def fetch_items():
-    cutoff = datetime.now(timezone.utc) - timedelta(days=2)
+    target_date = datetime.strptime(TARGET_DATE, "%Y-%m-%d").date()
     gathered = []
     for source, url in FEEDS:
         print(f"Fetching RSS: {source}", flush=True)
@@ -37,17 +39,16 @@ def fetch_items():
                 link = entry.get("link", "").strip()
                 summary = re.sub(r"<[^>]+>", " ", entry.get("summary", "")).strip()
                 published = entry.get("published") or entry.get("updated") or ""
-                try:
-                    dt = parsedate_to_datetime(published)
-                    if dt.tzinfo is None:
-                        dt = dt.replace(tzinfo=timezone.utc)
-                    if dt < cutoff:
-                        continue
-                except Exception:
-                    pass
+                parsed = entry.get("published_parsed") or entry.get("updated_parsed")
+                # Do not silently accept undated or stale records as today's news.
+                if not parsed:
+                    continue
+                published_date = datetime(*parsed[:6], tzinfo=timezone.utc).astimezone(IST).date()
+                if published_date != target_date:
+                    continue
                 if title and link.startswith("http"):
                     gathered.append({"source": source, "title": title, "summary": summary[:900],
-                                     "url": link, "published": published})
+                                     "url": link, "published": published, "published_date": published_date.isoformat()})
         except Exception as e:
             print(f"  Feed failed: {source}: {e}", flush=True)
     seen, unique = set(), []
@@ -68,7 +69,7 @@ def call_gemini(raw):
 You are an accurate NDA (India National Defence Academy) current-affairs editor.
 Use ONLY the supplied news records. Never invent facts, dates, names, numbers, quotes or links.
 If a record lacks enough detail, omit it. Prefer official PIB/ISRO/defence sources.
-Select 8-12 high-value stories from the previous calendar day (India time), across national,
+Select up to 10 high-value stories published on exactly {TARGET_DATE} (India time), across national,
 international, defence, science/space, sports, awards/appointments and government schemes.
 Avoid duplicate stories and low-value celebrity/entertainment news.
 For each story, source_url MUST be copied exactly from one supplied record URL. Never create a URL.
@@ -76,10 +77,10 @@ Return ONLY valid JSON with keys: date, title, intro, items, mcqs, sources.
 Each item: headline_en, summary_en (2-3 clear sentences), summary_hi (accurate simple Hindi),
 exam_point (one concise NDA-relevant fact), category, priority (Must Know/Should Know/Low Priority),
 source_name, source_url, image_url (only if an image URL exists in supplied record; otherwise empty).
-Create 10 MCQs from the selected stories, each with question_en, question_hi, options (4 strings),
-answer (exact option text), explanation (brief English and Hindi).
+Create 10 MCQs from the selected stories, each with question_en, question_hi, options (exactly 4 strings),
+answer (exact option text), explanation_en (brief factual English explanation), explanation_hi (brief accurate Hindi explanation).
 Questions must be answerable from the selected stories; do not label them as PYQs.
-Set date to the previous calendar date in Asia/Kolkata.
+Set date to exactly {TARGET_DATE}. Do not use today's date.
 News records:
 {json.dumps(raw, ensure_ascii=False)}
 """
@@ -136,6 +137,23 @@ News records:
 
     if not isinstance(result, dict) or not isinstance(result.get("items"), list) or not isinstance(result.get("mcqs"), list):
         raise RuntimeError("Gemini JSON is missing the required items or mcqs lists.")
+    if result.get("date") != TARGET_DATE:
+        raise RuntimeError(f"Gemini returned date {result.get('date')!r}; expected {TARGET_DATE}.")
+    if not result["items"]:
+        raise RuntimeError("Gemini returned no usable news stories.")
+    for number, item in enumerate(result["items"], 1):
+        required = ("headline_en", "summary_en", "summary_hi", "exam_point", "source_name", "source_url")
+        if any(not str(item.get(field, "")).strip() for field in required):
+            raise RuntimeError(f"Story {number} is missing a required bilingual/source field.")
+    for number, question in enumerate(result["mcqs"], 1):
+        if not question.get("question_en") or not question.get("question_hi"):
+            raise RuntimeError(f"MCQ {number} is missing its English or Hindi question.")
+        if not isinstance(question.get("options"), list) or len(question["options"]) != 4:
+            raise RuntimeError(f"MCQ {number} must have exactly four options.")
+        if question.get("answer") not in question["options"]:
+            raise RuntimeError(f"MCQ {number} answer does not match one of its options.")
+        if not question.get("explanation_en") or not question.get("explanation_hi"):
+            raise RuntimeError(f"MCQ {number} is missing its bilingual explanation.")
 
     allowed_urls = {item["url"] for item in raw}
     for item in result.get("items", []):
@@ -148,14 +166,16 @@ News records:
     ))
     if not result["sources"]:
         result["sources"] = [item["url"] for item in raw[:15]]
+    result["date"] = TARGET_DATE
     result["updated_at"] = datetime.now(timezone.utc).isoformat()
     return result
 
 if __name__ == "__main__":
     print("Starting NDA current-affairs generation...", flush=True)
+    print(f"Target publication date (IST): {TARGET_DATE}", flush=True)
     raw = fetch_items()
     if not raw:
-        raise SystemExit("No feed entries collected; retaining previous digest.")
+        raise SystemExit(f"No RSS entries published on {TARGET_DATE}; retaining previous digest.")
     digest = call_gemini(raw)
     with open(OUT, "w", encoding="utf-8") as file:
         json.dump(digest, file, ensure_ascii=False, indent=2)
