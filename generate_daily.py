@@ -23,8 +23,15 @@ def fetch_items():
     cutoff = datetime.now(timezone.utc) - timedelta(days=2)
     gathered = []
     for source, url in FEEDS:
+        print(f"Fetching RSS: {source}", flush=True)
         try:
-            feed = feedparser.parse(url)
+            # Apply a firm timeout; feedparser.parse(url) can otherwise wait without
+            # giving the Actions log any indication of which feed is responding.
+            request = urllib.request.Request(url, headers={"User-Agent": "NDA-Current-Affairs-Bot/1.0"})
+            with urllib.request.urlopen(request, timeout=20) as response:
+                feed_bytes = response.read()
+            feed = feedparser.parse(feed_bytes)
+            print(f"  {source}: {len(feed.entries)} entries received", flush=True)
             for entry in feed.entries[:18]:
                 title = entry.get("title", "").strip()
                 link = entry.get("link", "").strip()
@@ -42,13 +49,14 @@ def fetch_items():
                     gathered.append({"source": source, "title": title, "summary": summary[:900],
                                      "url": link, "published": published})
         except Exception as e:
-            print("Feed failed:", source, str(e))
+            print(f"  Feed failed: {source}: {e}", flush=True)
     seen, unique = set(), []
     for item in gathered:
         key = re.sub(r"\W+", "", item["title"].lower())
         if key not in seen:
             seen.add(key)
             unique.append(item)
+    print(f"RSS complete: {len(unique)} unique stories collected", flush=True)
     return unique[:75]
 
 def call_gemini(raw):
@@ -89,6 +97,7 @@ News records:
         headers={"x-goog-api-key": key, "Content-Type": "application/json"},
         method="POST"
     )
+    print(f"Sending {len(raw)} source records to Gemini model {MODEL}...", flush=True)
     try:
         with urllib.request.urlopen(request, timeout=120) as response:
             payload = json.loads(response.read().decode("utf-8"))
@@ -112,7 +121,6 @@ News records:
     if not isinstance(result, dict) or not isinstance(result.get("items"), list) or not isinstance(result.get("mcqs"), list):
         raise RuntimeError("Gemini JSON is missing the required items or mcqs lists.")
 
-    # Keep only source links that were actually present in the RSS input.
     allowed_urls = {item["url"] for item in raw}
     for item in result.get("items", []):
         if item.get("source_url") not in allowed_urls:
@@ -128,10 +136,11 @@ News records:
     return result
 
 if __name__ == "__main__":
+    print("Starting NDA current-affairs generation...", flush=True)
     raw = fetch_items()
     if not raw:
         raise SystemExit("No feed entries collected; retaining previous digest.")
     digest = call_gemini(raw)
     with open(OUT, "w", encoding="utf-8") as file:
         json.dump(digest, file, ensure_ascii=False, indent=2)
-    print("Saved", len(digest.get("items", [])), "stories and", len(digest.get("mcqs", [])), "MCQs")
+    print("Saved", len(digest.get("items", [])), "stories and", len(digest.get("mcqs", [])), "MCQs", flush=True)
