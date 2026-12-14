@@ -98,14 +98,30 @@ News records:
         method="POST"
     )
     print(f"Sending {len(raw)} source records to Gemini model {MODEL}...", flush=True)
-    try:
-        with urllib.request.urlopen(request, timeout=120) as response:
-            payload = json.loads(response.read().decode("utf-8"))
-    except urllib.error.HTTPError as error:
-        detail = error.read().decode("utf-8", errors="replace")[:1800]
-        raise RuntimeError(f"Gemini API HTTP {error.code}: {detail}") from error
-    except urllib.error.URLError as error:
-        raise RuntimeError(f"Could not reach Gemini API: {error}") from error
+    # Gemini can temporarily return 429/5xx during demand spikes.
+    # Retry a few times with backoff instead of failing the daily build immediately.
+    payload = None
+    retryable = {429, 500, 502, 503, 504}
+    for attempt, delay in enumerate((0, 12, 25, 45), start=1):
+        if delay:
+            print(f"Gemini retry {attempt}/4 after {delay}s...", flush=True)
+            import time
+            time.sleep(delay)
+        try:
+            with urllib.request.urlopen(request, timeout=90) as response:
+                payload = json.loads(response.read().decode("utf-8"))
+            break
+        except urllib.error.HTTPError as error:
+            detail = error.read().decode("utf-8", errors="replace")[:1800]
+            if error.code not in retryable or attempt == 4:
+                raise RuntimeError(f"Gemini API HTTP {error.code}: {detail}") from error
+            print(f"Gemini HTTP {error.code}; temporary server/rate issue.", flush=True)
+        except urllib.error.URLError as error:
+            if attempt == 4:
+                raise RuntimeError(f"Could not reach Gemini API after 4 attempts: {error}") from error
+            print(f"Gemini connection issue: {error}", flush=True)
+    if payload is None:
+        raise RuntimeError("Gemini did not return a response after 4 attempts.")
 
     candidates = payload.get("candidates", [])
     parts = candidates[0].get("content", {}).get("parts", []) if candidates else []
