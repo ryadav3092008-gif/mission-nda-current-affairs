@@ -1,5 +1,5 @@
-"""Fetches RSS headlines and asks an LLM to produce a source-grounded bilingual NDA digest.
-Run once daily from GitHub Actions. Requires OPENAI_API_KEY."""
+"""Fetch RSS headlines and generate a source-grounded bilingual NDA digest with Gemini.
+Requires GEMINI_API_KEY in the environment (never commit the key)."""
 import os, json, re, urllib.request, urllib.error
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -14,6 +14,8 @@ FEEDS = [
     ("Reuters World", "https://feeds.reuters.com/Reuters/worldNews"),
     ("Olympics", "https://olympics.com/en/news/rss")
 ]
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
+API_URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
 OUT = os.path.join(os.path.dirname(__file__), "data", "latest.json")
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 
@@ -30,27 +32,30 @@ def fetch_items():
                 published = entry.get("published") or entry.get("updated") or ""
                 try:
                     dt = parsedate_to_datetime(published)
-                    if dt.tzinfo is None: dt = dt.replace(tzinfo=timezone.utc)
-                    if dt < cutoff: continue
+                    if dt.tzinfo is None:
+                        dt = dt.replace(tzinfo=timezone.utc)
+                    if dt < cutoff:
+                        continue
                 except Exception:
                     pass
-                if title and link:
+                if title and link.startswith("http"):
                     gathered.append({"source": source, "title": title, "summary": summary[:900],
                                      "url": link, "published": published})
         except Exception as e:
             print("Feed failed:", source, str(e))
-    # dedupe by normalized title
     seen, unique = set(), []
-    for x in gathered:
-        k = re.sub(r"\W+", "", x["title"].lower())
-        if k not in seen:
-            seen.add(k); unique.append(x)
+    for item in gathered:
+        key = re.sub(r"\W+", "", item["title"].lower())
+        if key not in seen:
+            seen.add(key)
+            unique.append(item)
     return unique[:75]
 
-def call_openai(raw):
-    key = os.environ.get("OPENAI_API_KEY")
+def call_gemini(raw):
+    key = os.environ.get("GEMINI_API_KEY")
     if not key:
-        raise RuntimeError("OPENAI_API_KEY is missing")
+        raise RuntimeError("GEMINI_API_KEY is missing. Add it in GitHub repository Actions secrets.")
+
     prompt = f"""
 You are an accurate NDA (India National Defence Academy) current-affairs editor.
 Use ONLY the supplied news records. Never invent facts, dates, names, numbers, quotes or links.
@@ -58,47 +63,75 @@ If a record lacks enough detail, omit it. Prefer official PIB/ISRO/defence sourc
 Select 8-12 high-value stories from the previous calendar day (India time), across national,
 international, defence, science/space, sports, awards/appointments and government schemes.
 Avoid duplicate stories and low-value celebrity/entertainment news.
+For each story, source_url MUST be copied exactly from one supplied record URL. Never create a URL.
 Return ONLY valid JSON with keys: date, title, intro, items, mcqs, sources.
 Each item: headline_en, summary_en (2-3 clear sentences), summary_hi (accurate simple Hindi),
 exam_point (one concise NDA-relevant fact), category, priority (Must Know/Should Know/Low Priority),
 source_name, source_url, image_url (only if an image URL exists in supplied record; otherwise empty).
 Create 10 MCQs from the selected stories, each with question_en, question_hi, options (4 strings),
-answer (exact option text), explanation (English and Hindi brief).
+answer (exact option text), explanation (brief English and Hindi).
 Questions must be answerable from the selected stories; do not label them as PYQs.
 Set date to the previous calendar date in Asia/Kolkata.
 News records:
 {json.dumps(raw, ensure_ascii=False)}
 """
-    body = {"model": os.environ.get("OPENAI_MODEL", "gpt-4.1-mini"),
-            "input": [{"role":"user","content":[{"type":"input_text","text":prompt}]}],
-            "text":{"format":{"type":"json_object"}}}
-    req = urllib.request.Request("https://api.openai.com/v1/responses",
+    body = {
+        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+        "generationConfig": {
+            "temperature": 0.2,
+            "maxOutputTokens": 8192,
+            "responseMimeType": "application/json"
+        }
+    }
+    request = urllib.request.Request(
+        API_URL,
         data=json.dumps(body).encode("utf-8"),
-        headers={"Authorization":"Bearer "+key, "Content-Type":"application/json"})
-    with urllib.request.urlopen(req, timeout=90) as r:
-        response = json.loads(r.read().decode("utf-8"))
-    text = ""
-    for block in response.get("output", []):
-        for c in block.get("content", []):
-            if c.get("type") == "output_text":
-                text += c.get("text", "")
-    if not text:
-        raise RuntimeError("No JSON text returned by model")
-    result = json.loads(text)
-    result["updated_at"] = datetime.now(timezone.utc).isoformat()
-    # Keep only valid URLs and attach original source links where model omitted them.
+        headers={"x-goog-api-key": key, "Content-Type": "application/json"},
+        method="POST"
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=120) as response:
+            payload = json.loads(response.read().decode("utf-8"))
+    except urllib.error.HTTPError as error:
+        detail = error.read().decode("utf-8", errors="replace")[:1800]
+        raise RuntimeError(f"Gemini API HTTP {error.code}: {detail}") from error
+    except urllib.error.URLError as error:
+        raise RuntimeError(f"Could not reach Gemini API: {error}") from error
+
+    candidates = payload.get("candidates", [])
+    parts = candidates[0].get("content", {}).get("parts", []) if candidates else []
+    output = "".join(part.get("text", "") for part in parts)
+    if not output:
+        reason = candidates[0].get("finishReason", "unknown") if candidates else "no candidates"
+        raise RuntimeError(f"Gemini returned no text (finish reason: {reason}).")
+    try:
+        result = json.loads(output)
+    except json.JSONDecodeError as error:
+        raise RuntimeError(f"Gemini response was not valid JSON: {error}") from error
+
+    if not isinstance(result, dict) or not isinstance(result.get("items"), list) or not isinstance(result.get("mcqs"), list):
+        raise RuntimeError("Gemini JSON is missing the required items or mcqs lists.")
+
+    # Keep only source links that were actually present in the RSS input.
+    allowed_urls = {item["url"] for item in raw}
+    for item in result.get("items", []):
+        if item.get("source_url") not in allowed_urls:
+            item["source_url"] = ""
+        if item.get("image_url") and not str(item["image_url"]).startswith("https://"):
+            item["image_url"] = ""
     result["sources"] = list(dict.fromkeys(
-        [x.get("source_url","") for x in result.get("items",[]) if x.get("source_url","").startswith("http")]
+        item["source_url"] for item in result["items"] if item.get("source_url")
     ))
     if not result["sources"]:
-        result["sources"] = [x["url"] for x in raw[:15]]
+        result["sources"] = [item["url"] for item in raw[:15]]
+    result["updated_at"] = datetime.now(timezone.utc).isoformat()
     return result
 
 if __name__ == "__main__":
     raw = fetch_items()
     if not raw:
         raise SystemExit("No feed entries collected; retaining previous digest.")
-    digest = call_openai(raw)
-    with open(OUT, "w", encoding="utf-8") as f:
-        json.dump(digest, f, ensure_ascii=False, indent=2)
+    digest = call_gemini(raw)
+    with open(OUT, "w", encoding="utf-8") as file:
+        json.dump(digest, file, ensure_ascii=False, indent=2)
     print("Saved", len(digest.get("items", [])), "stories and", len(digest.get("mcqs", [])), "MCQs")
