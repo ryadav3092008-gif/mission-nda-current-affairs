@@ -1,228 +1,202 @@
 {
-  "date": "2026-12-14",
-  "title": "NDA Current Affairs Digest - December 14, 2026",
-  "intro": "Daily current affairs highlights tailored for NDA aspirants covering national developments, global technology disruptions, economic updates, and strategic defence insights based on official news sources.",
+  "date": "2026-12-13",
+  "title": "NDA Current Affairs Update - December 13, 2026",
+  "intro": "Daily curated current affairs updates for NDA aspirants based on official news sources for December 13, 2026.",
   "items": [
     {
-      "headline_en": "Microsoft Azure Global Outage Grounds Hundreds of IndiGo Flights Across India",
-      "summary_en": "A massive global Microsoft Azure outage severely disrupted IndiGo's reservation and operational systems on Monday, leading to the cancellation of nearly 300 flights nationwide. The Civil Aviation Ministry reported that the disruption impacted over 51,000 passengers before services began to progressively stabilize.",
-      "summary_hi": "सोमवार को माइक्रोसॉफ्ट एज़ूर की वैश्विक तकनीकी खराबी के कारण इंडिगो एयरलाइंस की बुकिंग और संचालन व्यवस्था प्रभावित हुई, जिससे देश भर में लगभग 300 उड़ानें रद्द करनी पड़ीं। नागरिक उड्डयन मंत्रालय के अनुसार इस व्यवधान से 51,000 से अधिक यात्री प्रभावित हुए।",
-      "exam_point": "Global cloud outages affecting critical aviation infrastructure highlight the vulnerability of digital transport networks.",
-      "category": "Science & Tech",
-      "priority": "Must Know",
-      "source_name": "The Hindu National",
-      "source_url": "https://www.thehindu.com/news/national/indigo-flight-cancellations-full-list-of-affected-flights-december-14-2026/article71813105.ece",
-      "image_url": ""
-    },
-    {
-      "headline_en": "PM Modi Discusses Advanced Google Data Centre and AI Investments in Vizag with Sundar Pichai",
-      "summary_en": "During a meeting in Miami, Prime Minister Narendra Modi reviewed Google's advanced data centre project in Visakhapatnam with CEO Sundar Pichai. Both leaders emphasized the immense potential of combining Google's technological prowess with India's vibrant youth talent to expand AI accessibility.",
-      "summary_hi": "मियामी में हुई बैठक के दौरान प्रधानमंत्री नरेंद्र मोदी ने सुंदर पिचाई के साथ विशाखापत्तनम में गूगल के डेटा सेंटर प्रोजेक्ट की समीक्षा की। दोनों नेताओं ने भारत की युवा प्रतिभा और गूगल की तकनीकी क्षमता के सहयोग से एआई को सुलभ बनाने पर चर्चा की।",
-      "exam_point": "Visakhapatnam is hosting one of the world's advanced Google data centre infrastructure projects.",
-      "category": "National",
-      "priority": "Must Know",
-      "source_name": "The Hindu National",
-      "source_url": "https://www.thehindu.com/news/national/andhra-pradesh/modi-checks-on-google-data-centre-in-vizag-during-miami-meeting-with-sundar-pichai/article71813055.ece",
-      "image_url": ""
-    },
-    {
-      "headline_en": "FSSAI Orders KRBL to Recall India Gate Basmati Rice Batch After Sample Fails Safety Standards",
-      "summary_en": "The Food Safety and Standards Authority of India (FSSAI) has ordered KRBL to recall a specific batch of India Gate basmati rice after regulatory samples failed to meet prescribed limits for the fungicide isoprothiolane. The food regulator has also initiated prosecution proceedings against the company.",
-      "summary_hi": "भारतीय खाद्य सुरक्षा और मानक प्राधिकरण (FSSAI) ने इंडिया गेट बासमती चावल के एक बैच को असुरक्षित घोषित करते हुए वापस मंगाने का आदेश दिया है। इस नमूने में कवकनाशक आइसोप्रोथियोलेन की मात्रा निर्धारित सीमा से अधिक पाई गई थी।",
-      "exam_point": "FSSAI is the apex regulatory body for food safety in India under the Ministry of Health and Family Welfare.",
-      "category": "Government Schemes",
-      "priority": "Should Know",
-      "source_name": "The Hindu National",
-      "source_url": "https://www.thehindu.com/news/national/fssai-finds-india-gate-basmati-rice-sample-unsafe-orders-krbl-to-recall-batch/article71813212.ece",
-      "image_url": ""
-    },
-    {
-      "headline_en": "India and Canada Advance Trade Agreement Talks, Final Deal Expected Next Month",
-      "summary_en": "Bilateral trade negotiations between India and Canada have successfully advanced through intensive discussions regarding tariffs and agricultural concessions. A comprehensive trade agreement between the two nations is officially expected to be signed next month.",
-      "summary_hi": "भारत और कनाडा के बीच द्विपक्षीय व्यापार समझौते को लेकर बातचीत अंतिम चरण में पहुंच गई है। टैरिफ और कृषि रियायतों पर चर्चा के बाद अगले महीने इस समझौते पर हस्ताक्षर होने की उम्मीद है।",
-      "exam_point": "Bilateral free trade negotiations focus on mutual tariff reductions and agricultural market access.",
-      "category": "International",
-      "priority": "Should Know",
-      "source_name": "Indian Express Explained",
-      "source_url": "https://indianexpress.com/article/explained/india-canada-trade-deal-negotiations-close-in-9-months-agreement-set-to-be-signed-next-year-11004378/",
-      "image_url": ""
-    },
-    {
-      "headline_en": "Bharat Forge-Led Consortium Deal Marks Significant Step for India's AMCA Programme",
-      "summary_en": "The recent consortium deal led by Bharat Forge for India's Advanced Medium Combat Aircraft (AMCA) represents a major milestone for indigenous defense manufacturing. The project accelerates India's pursuit of developing advanced fifth-generation fighter jet capabilities.",
-      "summary_hi": "भारत फोर्ज के नेतृत्व वाले संघ द्वारा एएमसीए (एडवांस्ड मीडियम कॉम्बैट एयरक्राफ्ट) के लिए किया गया समझौता स्वदेशी रक्षा निर्माण में एक मील का पत्थर है। यह पांचवीं पीढ़ी के फाइटर जेट के विकास को गति प्रदान करेगा।",
-      "exam_point": "AMCA is India's indigenous fifth-generation stealth fighter aircraft development program.",
+      "headline_en": "China's new engineering breakthrough in Tibet dam construction and its implications for India",
+      "summary_en": "China has achieved a significant engineering breakthrough in constructing a massive dam in Tibet. This development raises strategic and ecological concerns for India, particularly regarding downstream water flows in Arunachal Pradesh.",
+      "summary_hi": "चीन ने तिब्बत में एक बड़े बांध के निर्माण में एक महत्वपूर्ण इंजीनियरिंग सफलता हासिल की है। इस विकास से भारत के लिए रणनीतिक और पारिस्थितिक चिंताएं पैदा होती हैं, विशेष रूप से अरुणाचल प्रदेश में नीचे की ओर पानी के प्रवाह के संबंध में।",
+      "exam_point": "Dam construction in Tibet by China impacts downstream water security in India, especially affecting Arunachal Pradesh.",
       "category": "Defence",
       "priority": "Must Know",
-      "source_name": "Indian Express Explained",
-      "source_url": "https://indianexpress.com/article/explained/amca-india-fifth-generation-fighter-jet-bharat-forge-consortium-11002915/",
-      "image_url": ""
-    },
-    {
-      "headline_en": "New Dam Construction Engineering Breakthrough in Tibet Raises Strategic Concerns for India",
-      "summary_en": "China has achieved a notable engineering breakthrough in the construction of a massive dam in Tibet upstream from Arunachal Pradesh. Security and hydrological experts are closely analyzing its potential downstream implications for India's water resource management.",
-      "summary_hi": "चीन ने तिब्बत में अरुणाचल प्रदेश के ऊपरी हिस्से में एक विशाल बांध के निर्माण में नई इंजीनियरिंग सफलता हासिल की है। सामरिक और जल संसाधन विशेषज्ञ भारत पर इसके निचले बहाव के प्रभावों का आकलन कर रहे हैं।",
-      "exam_point": "Upstream dam construction on trans-boundary rivers like the Brahmaputra poses strategic hydrological implications for India.",
-      "category": "International",
-      "priority": "Should Know",
       "source_name": "Indian Express Explained",
       "source_url": "https://indianexpress.com/article/explained/china-dam-tibet-arunachal-breakthrough-impact-india-11004064/",
       "image_url": ""
     },
     {
-      "headline_en": "Madras High Court Directs Recovery of Government Lands Leased to Sathya Studios",
-      "summary_en": "The Madras High Court has ordered the recovery of government lands originally leased out to MGR's Sathya Studios in 1968. The court also directed the Tamil Nadu government to expedite the laying of a new link road across those properties.",
-      "summary_hi": "मद्रास उच्च न्यायालय ने 1968 में एम जी आर के सत्य स्टूडियो को पट्टे पर दी गई सरकारी भूमि को वापस लेने का आदेश दिया है। अदालत ने राज्य सरकार को उस भूमि पर नई संपर्क सड़क के निर्माण कार्य में तेजी लाने का निर्देश भी दिया है।",
-      "exam_point": "High courts exercise writ jurisdiction and superintendence over subordinate courts under Article 226 of the Constitution.",
+      "headline_en": "Commemorating 25 years of the 2001 Indian Parliament attacks",
+      "summary_en": "India marks 25 years since the infamous 2001 Parliament attacks by terrorists. The timeline highlights how security was breached and the subsequent measures taken to strengthen national security.",
+      "summary_hi": "भारत 2001 के कुख्यात संसद हमलों के 25 साल पूरे होने का जश्न मना रहा है। यह समयरेखा इस बात पर प्रकाश डालती है कि सुरक्षा में कैसे सेंध लगाई गई थी और राष्ट्रीय सुरक्षा को मजबूत करने के लिए बाद में क्या उपाय किए गए।",
+      "exam_point": "The Indian Parliament attack took place in December 2001, prompting massive overhauls in national security and counter-terrorism protocols.",
       "category": "National",
-      "priority": "Low Priority",
-      "source_name": "The Hindu National",
-      "source_url": "https://www.thehindu.com/news/cities/chennai/recover-govt-lands-leased-out-to-mgrs-sathya-studios-in-1968-orders-madras-high-court/article71812906.ece",
+      "priority": "Must Know",
+      "source_name": "Indian Express Explained",
+      "source_url": "https://indianexpress.com/article/explained/25-years-parliament-attack-timeline-pakistan-11003824/",
       "image_url": ""
     },
     {
-      "headline_en": "Experts Warn AI-Driven Cyberattacks Could Spark Severe Global Digital Outages",
-      "summary_en": "Cybersecurity experts have warned that increasingly sophisticated AI-driven cyberattacks could trigger widespread global digital disruptions. Recent high-profile outages across cloud storage, banking, and aviation networks underscore these growing technological vulnerabilities.",
-      "summary_hi": "साइबर सुरक्षा विशेषज्ञों ने चेतावनी दी है कि एआई-संचालित साइबर हमले वैश्विक स्तर पर बड़े पैमाने पर डिजिटल व्यवधान पैदा कर सकते हैं। हालिया क्लाउड और बैंकिंग नेटवर्क की रुकावटें इन बढ़ती तकनीकी कमजोरियों को दर्शाती हैं।",
-      "exam_point": "AI-driven cyber threats pose multi-sectoral risks to critical national infrastructure.",
-      "category": "Science & Tech",
+      "headline_en": "India-Canada trade deal details: Tariff gains and agricultural concessions",
+      "summary_en": "A new trade deal between India and Canada outlines mutual gains on tariffs and agricultural concessions. Experts are analyzing both the economic benefits and the remaining unknown factors of the agreement.",
+      "summary_hi": "भारत और कनाडा के बीच एक नए व्यापार समझौते में टैरिफ और कृषि रियायतों पर आपसी लाभ की रूपरेखा तैयार की गई है। विशेषज्ञ समझौते के आर्थिक लाभों और शेष अज्ञात कारकों दोनों का विश्लेषण कर रहे हैं।",
+      "exam_point": "India and Canada bilateral trade agreements focus on tariff reductions and agricultural market access.",
+      "category": "National",
       "priority": "Should Know",
-      "source_name": "The Hindu National",
-      "source_url": "https://www.thehindu.com/news/national/kerala/ai-driven-cyberattacks-could-trigger-global-digital-outages-experts-warn/article71803501.ece",
+      "source_name": "Indian Express Explained",
+      "source_url": "https://indianexpress.com/article/explained/explained-economics/the-india-canada-trade-deal-gains-on-tariffs-unknowns-11003747/",
+      "image_url": ""
+    },
+    {
+      "headline_en": "South Indian states control population growth while northern states lag behind",
+      "summary_en": "An analysis explores the socio-economic and demographic reasons behind southern Indian states successfully controlling population growth compared to their northern counterparts. Lower fertility rates in the south contrast sharply with northern trends.",
+      "summary_hi": "एक विश्लेषण उन सामाजिक-आर्थिक और जनसांख्यिकीय कारणों की पड़ताल करता है जिनके कारण दक्षिणी भारतीय राज्यों ने अपने उत्तरी समकक्षों की तुलना में जनसंख्या वृद्धि को सफलतापूर्वक नियंत्रित किया है। दक्षिण में कम प्रजनन दर उत्तरी रुझानों के विपरीत है।",
+      "exam_point": "Demographic divergence between southern and northern Indian states impacts resource allocation and policy planning.",
+      "category": "National",
+      "priority": "Should Know",
+      "source_name": "Indian Express Explained",
+      "source_url": "https://indianexpress.com/article/explained/south-india-population-control-faster-reasons-north-comparison-11004197/",
+      "image_url": ""
+    },
+    {
+      "headline_en": "Gujarat High Court rules on Muslim widow's guardianship of minor's property",
+      "summary_en": "The Gujarat High Court delivered a significant legal ruling regarding whether a Muslim widow qualifies as the legal guardian of her minor child's property under personal law. The case highlights intricacies in personal law guardianship provisions.",
+      "summary_hi": "गुजरात उच्च न्यायालय ने एक महत्वपूर्ण कानूनी फैसला सुनाया है कि क्या मुस्लिम विधवा व्यक्तिगत कानून के तहत अपने नाबालिग बच्चे की संपत्ति की कानूनी संरक्षक के रूप में योग्य है।",
+      "exam_point": "Under Muslim personal law, a mother's right as a legal guardian of a minor's property has specific legal boundaries as adjudicated by high courts.",
+      "category": "National",
+      "priority": "Should Know",
+      "source_name": "Indian Express Explained",
+      "source_url": "https://indianexpress.com/article/explained/explained-law/mother-guardian-minor-property-muslim-personal-law-gujarat-hc-11003133/",
       "image_url": ""
     }
   ],
   "mcqs": [
     {
-      "question_en": "Which global technology platform's cloud storage outage caused widespread cancellations of IndiGo flights across India?",
-      "question_hi": "किस वैश्विक तकनीकी मंच के क्लाउड स्टोरेज में आई खराबी के कारण भारत भर में इंडिगो की उड़ानें रद्द करनी पड़ीं?",
+      "question_en": "Where is China constructing the major dam that recently achieved an engineering breakthrough of strategic concern to India?",
+      "question_hi": "चीन उस प्रमुख बांध का निर्माण कहाँ कर रहा है जिसने हाल ही में भारत के लिए रणनीतिक चिंता का विषय बनने वाली इंजीनियरिंग सफलता हासिल की है?",
       "options": [
-        "Google Cloud",
-        "Microsoft Azure",
-        "Amazon Web Services",
-        "IBM Cloud"
+        "Xinjiang",
+        "Tibet",
+        "Sichuan",
+        "Qinghai"
       ],
-      "answer": "Microsoft Azure",
-      "explanation_en": "A global Microsoft Azure cloud storage outage disrupted IndiGo's reservation and operational systems. / माइक्रोसॉफ्ट एज़ूर की वैश्विक तकनीकी खराबी ने इंडिगो के संचालन को बाधित किया।"
+      "answer": "Tibet",
+      "explanation_en": "China is constructing the dam in Tibet, raising downstream ecological and security concerns for India, especially regarding Arunachal Pradesh.",
+      "explanation_hi": "चीन तिब्बत में बांध का निर्माण कर रहा है, जिससे भारत के लिए नीचे की ओर पारिस्थितिक और सुरक्षा संबंधी चिंताएं बढ़ रही हैं।"
     },
     {
-      "question_en": "Prime Minister Narendra Modi recently reviewed a major advanced data centre project in which Indian city during his meeting with Sundar Pichai?",
-      "question_hi": "प्रधानमंत्री नरेंद्र मोदी ने सुंदर पिचाई के साथ बैठक के दौरान किस भारतीय शहर में उन्नत डेटा सेंटर परियोजना की समीक्षा की?",
+      "question_en": "The Indian Parliament attacks, which marked 25 years of remembrance, took place in which year?",
+      "question_hi": "भारतीय संसद पर हमले, जिनकी याद में 25 वर्ष पूरे हुए, किस वर्ष हुए थे?",
       "options": [
-        "Hyderabad",
-        "Visakhapatnam",
-        "Bengaluru",
-        "Chennai"
+        "1999",
+        "2001",
+        "2003",
+        "2005"
       ],
-      "answer": "Visakhapatnam",
-      "explanation_en": "The meeting highlighted Google's advanced data centre project in Vizag (Visakhapatnam). / बैठक में विशाखापत्तनम में गूगल के डेटा सेंटर प्रोजेक्ट पर चर्चा हुई।"
+      "answer": "2001",
+      "explanation_en": "The Indian Parliament attack occurred in December 2001, prompting major security overhauls.",
+      "explanation_hi": "भारतीय संसद पर हमला दिसंबर 2001 में हुआ था, जिसके कारण बड़े पैमाने पर सुरक्षा ओवरहाल किए गए।"
     },
     {
-      "question_en": "Which regulatory body ordered KRBL to recall a batch of India Gate basmati rice for failing safety standards regarding isoprothiolane?",
-      "question_hi": "किस नियामक संस्था ने आइसोप्रोथियोलेन के स्तर पर फेल होने के बाद इंडिया गेट बासमती चावल के बैच को वापस मंगाने का आदेश दिया?",
+      "question_en": "Which region's states were analyzed for successfully controlling population growth faster compared to the other region?",
+      "question_hi": "दूसरे क्षेत्र की तुलना में तेजी से जनसंख्या वृद्धि को सफलतापूर्वक नियंत्रित करने के लिए किस क्षेत्र के राज्यों का विश्लेषण किया गया?",
       "options": [
-        "FSSAI",
-        "BIS",
-        "CDSCO",
-        "APEDA"
+        "South India",
+        "North-East India",
+        "Western India",
+        "Central India"
       ],
-      "answer": "FSSAI",
-      "explanation_en": "FSSAI ordered the recall after regulatory samples failed to meet prescribed fungicide limits. / FSSAI ने कवकनाशक की अधिक मात्रा पाए जाने पर यह आदेश दिया।"
+      "answer": "South India",
+      "explanation_en": "South Indian states have managed to control population growth and lower fertility rates faster than northern states.",
+      "explanation_hi": "दक्षिणी भारतीय राज्यों ने उत्तरी राज्यों की तुलना में तेजी से जनसंख्या वृद्धि को नियंत्रित करने और प्रजनन दर को कम करने में सफलता प्राप्त की है।"
     },
     {
-      "question_en": "What does the acronym AMCA stand for in the context of India's indigenous defence manufacturing?",
-      "question_hi": "भारत के स्वदेशी रक्षा निर्माण के संदर्भ में एएमसीए (AMCA) का पूर्ण रूप क्या है?",
+      "question_en": "Which High Court recently delivered a ruling regarding a Muslim widow's legal guardianship of a minor's property?",
+      "question_hi": "किस उच्च न्यायालय ने हाल ही में एक नाबालिग की संपत्ति पर मुस्लिम विधवा की कानूनी guardianship के संबंध में फैसला सुनाया है?",
       "options": [
-        "Advanced Medium Combat Aircraft",
-        "Automated Military Combat Artillery",
-        "Airborne Missile Combat Apparatus",
-        "Aero Mobile Combat Armour"
+        "Delhi High Court",
+        "Gujarat High Court",
+        "Bombay High Court",
+        "Kerala High Court"
       ],
-      "answer": "Advanced Medium Combat Aircraft",
-      "explanation_en": "AMCA stands for Advanced Medium Combat Aircraft, India's fifth-generation stealth fighter project. / एएमसीए का अर्थ एडवांस मीडियम कॉम्बैट एयरक्राफ्ट है।"
+      "answer": "Gujarat High Court",
+      "explanation_en": "The Gujarat High Court delivered the ruling on a Muslim widow's status as a legal guardian of a minor's property under personal law.",
+      "explanation_hi": "गुजरात उच्च न्यायालय ने व्यक्तिगत कानून के तहत नाबालिग की संपत्ति के कानूनी संरक्षक के रूप में मुस्लिम विधवा की स्थिति पर फैसला सुनाया।"
     },
     {
-      "question_en": "The Madras High Court recently ordered the recovery of government lands leased in 1968 to which historic film studio?",
-      "question_hi": "मद्रास उच्च न्यायालय ने 1968 में पट्टे पर दी गई सरकारी भूमि को वापस लेने का आदेश किस ऐतिहासिक फिल्म स्टूडियो के संबंध में दिया?",
+      "question_en": "Which country recently signed a trade deal with India focusing on tariff gains and agricultural concessions as reported in December 2026?",
+      "question_hi": "दिसंबर 2006 में रिपोर्ट किए गए टैरिफ लाभ और कृषि रियाאותों पर केंद्रित किस देश ने हाल ही में भारत के साथ व्यापार समझौते पर हस्ताक्षर किए?",
       "options": [
-        "AVM Studios",
-        "Sathya Studios",
-        "Prasad Studios",
-        "Gemini Studios"
+        "Australia",
+        "Canada",
+        "UK",
+        "USA"
       ],
-      "answer": "Sathya Studios",
-      "explanation_en": "The court ordered recovery of government lands leased out to MGR's Sathya Studios. / अदालत ने एम जी आर के सत्य स्टूडियो को दी गई भूमि को वापस लेने का आदेश दिया।"
+      "answer": "Canada",
+      "explanation_en": "India and Canada entered into a trade deal with gains on tariffs and agricultural concessions.",
+      "explanation_hi": "भारत और कनाडा ने टैरिफ और कृषि रियायतों पर लाभ के साथ एक व्यापार समझौते में प्रवेश किया।"
     },
     {
-      "question_en": "China has recently achieved an engineering breakthrough in building a massive dam in Tibet upstream from which Indian region?",
-      "question_hi": "चीन ने किस भारतीय क्षेत्र के ऊपरी हिस्से में तिब्बत में एक विशाल बांध के निर्माण में इंजीनियरिंग सफलता हासिल की है?",
+      "question_en": "China's dam project in Tibet primarily raises downstream water security concerns for which Indian state?",
+      "question_hi": "तिब्बत में चीन की बांध परियोजना मुख्य रूप से किस भारतीय राज्य के लिए नीचे की ओर पानी की सुरक्षा की चिंता पैदा करती है?",
       "options": [
-        "Ladakh",
-        "Arunachal Pradesh",
         "Sikkim",
-        "Uttarakhand"
+        "Arunachal Pradesh",
+        "Uttarakhand",
+        "Himachal Pradesh"
       ],
       "answer": "Arunachal Pradesh",
-      "explanation_en": "The dam is being built in Tibet upstream from Arunachal Pradesh. / यह बांध अरुणाचल प्रदेश के ऊपरी हिस्से तिब्बत में बनाया जा रहा है।"
+      "explanation_en": "The engineering breakthrough on the Tibet dam impacts downstream flows into Arunachal Pradesh.",
+      "explanation_hi": "तिब्बत बांध पर इंजीनियरिंग सफलता अरुणाचल प्रदेश में नीचे की ओर प्रवाह को प्रभावित करती है।"
     },
     {
-      "question_en": "Approximately how many IndiGo flights were cancelled across India following the Microsoft Azure outage?",
-      "question_hi": "माइक्रोसॉफ्ट एज़ूर आउटेज के बाद भारत भर में लगभग कितनी इंडिगो उड़ानें रद्द करनी पड़ीं?",
+      "question_en": "What was a major focus of the India-Canada trade deal discussed in December 2026?",
+      "question_hi": "दिसंबर 2026 में चर्चा किए गए भारत-कनाडा व्यापार समझौते का मुख्य फोकस क्या था?",
       "options": [
-        "100 flights",
-        "200 flights",
-        "Nearly 300 flights",
-        "500 flights"
+        "Defense procurement",
+        "Tariff gains and agri concessions",
+        "Space technology transfer",
+        "Maritime security pact"
       ],
-      "answer": "Nearly 300 flights",
-      "explanation_en": "Nearly 300 IndiGo flights were cancelled across India due to the IT disruption. / तकनीकी खराबी के कारण लगभग 300 उड़ानें रद्द हुईं।"
+      "answer": "Tariff gains and agri concessions",
+      "explanation_en": "The trade deal features gains on tariffs and agricultural concessions.",
+      "explanation_hi": "व्यापार समझौते में टैरिफ और कृषि रियायतों पर लाभ शामिल हैं।"
     },
     {
-      "question_en": "Which fungicide was found in excess regulatory limits in the recalled India Gate basmati rice batch?",
-      "question_hi": "वापस मंगाए गए इंडिया गेट बासमती चावल के बैच में कौन सा कवकनाशक निर्धारित सीमा से अधिक पाया गया था?",
+      "question_en": "The demographic comparison regarding population control highlighted a divergence between which parts of India?",
+      "question_hi": "जनसंख्या नियंत्रण के संबंध में जनसांख्यिकीय तुलना ने भारत के किन हिस्सों के बीच अंतर को उजागर किया?",
       "options": [
-        "Isoprothiolane",
-        "Malathion",
-        "Glyphosate",
-        "Carbendazim"
+        "East and West India",
+        "South and North India",
+        "Central and Coastal India",
+        "North-East and South India"
       ],
-      "answer": "Isoprothiolane",
-      "explanation_en": "The sample failed to meet the prescribed limit for the fungicide isoprothiolane. / नमूने में आइसोप्रोथियोलेन कवकनाशक की मात्रा अधिक पाई गई।"
+      "answer": "South and North India",
+      "explanation_en": "The analysis focused on how southern states controlled population growth while northern states lagged.",
+      "explanation_hi": "विश्लेषण इस बात पर केंद्रित था कि दक्षिणी राज्यों ने जनसंख्या वृद्धि को कैसे नियंत्रित किया जबकि उत्तरी राज्य पीछे रह गए।"
     },
     {
-      "question_en": "Which Indian industrial consortium secured a major deal regarding the fifth-generation AMCA fighter jet development?",
-      "question_hi": "पांचवीं पीढ़ी के एएमसीए फाइटर जेट विकास से संबंधित प्रमुख समझौता किस भारतीय औद्योगिक समूह के नेतृत्व में हुआ है?",
+      "question_en": "Under Muslim personal law, the Gujarat High Court case discussed the legal guardianship rights of whom?",
+      "question_hi": "मुस्लिम व्यक्तिगत कानून के तहत, गुजरात उच्च न्यायालय के मामले में किसकी कानूनी guardianship अधिकारों पर चर्चा की गई?",
       "options": [
-        "Tata Advanced Systems",
-        "Bharat Forge-led consortium",
-        "L&T Defence",
-        "Mahindra Defence"
+        "Muslim widow over minor's property",
+        "Grandfather over minor's custody",
+        "Uncle over agricultural land",
+        "Elder brother over business assets"
       ],
-      "answer": "Bharat Forge-led consortium",
-      "explanation_en": "A Bharat Forge-led group secured the deal for the fifth-gen fighter jet program. / भारत फोर्ज के नेतृत्व वाले संघ को यह सौदा मिला।"
+      "answer": "Muslim widow over minor's property",
+      "explanation_en": "The ruling addressed whether a Muslim widow is the legal guardian of a minor's property.",
+      "explanation_hi": "इस फैसले में इस बात पर ध्यान दिया गया कि क्या मुस्लिम विधवा नाबालिग की संपत्ति की कानूनी संरक्षक है।"
     },
     {
-      "question_en": "According to the Civil Aviation Ministry, approximately how many passengers were impacted by the IndiGo flight disruptions?",
-      "question_hi": "नागरिक उड्डयन मंत्रालय के अनुसार, इंडिगो उड़ान व्यवधान से लगभग कितने यात्री प्रभावित हुए?",
+      "question_en": "How many years have passed since the 2001 Parliament attacks as of December 2026?",
+      "question_hi": "दिसंबर 2026 तक 2001 के संसद हमलों को कितने वर्ष बीत चुके हैं?",
       "options": [
-        "25,000 passengers",
-        "51,000 passengers",
-        "75,000 passengers",
-        "1,00,000 passengers"
+        "20 years",
+        "25 years",
+        "30 years",
+        "15 years"
       ],
-      "answer": "51,000 passengers",
-      "explanation_en": "The disruptions impacted over 51,000 passengers, according to the Civil Aviation Ministry. / मंत्रालय के अनुसार 51,000 से अधिक यात्री प्रभावित हुए।"
+      "answer": "25 years",
+      "explanation_en": "December 2026 marks 25 years since the 2001 Parliament attacks.",
+      "explanation_hi": "दिसंबर 2026 में 2001 के संसद हमलों के 25 वर्ष पूरे हो गए हैं।"
     }
   ],
   "sources": [
-    "https://www.thehindu.com/news/national/indigo-flight-cancellations-full-list-of-affected-flights-december-14-2026/article71813105.ece",
-    "https://www.thehindu.com/news/national/andhra-pradesh/modi-checks-on-google-data-centre-in-vizag-during-miami-meeting-with-sundar-pichai/article71813055.ece",
-    "https://www.thehindu.com/news/national/fssai-finds-india-gate-basmati-rice-sample-unsafe-orders-krbl-to-recall-batch/article71813212.ece",
-    "https://indianexpress.com/article/explained/india-canada-trade-deal-negotiations-close-in-9-months-agreement-set-to-be-signed-next-year-11004378/",
-    "https://indianexpress.com/article/explained/amca-india-fifth-generation-fighter-jet-bharat-forge-consortium-11002915/",
     "https://indianexpress.com/article/explained/china-dam-tibet-arunachal-breakthrough-impact-india-11004064/",
-    "https://www.thehindu.com/news/cities/chennai/recover-govt-lands-leased-out-to-mgrs-sathya-studios-in-1968-orders-madras-high-court/article71812906.ece",
-    "https://www.thehindu.com/news/national/kerala/ai-driven-cyberattacks-could-trigger-global-digital-outages-experts-warn/article71803501.ece"
+    "https://indianexpress.com/article/explained/25-years-parliament-attack-timeline-pakistan-11003824/",
+    "https://indianexpress.com/article/explained/explained-economics/the-india-canada-trade-deal-gains-on-tariffs-unknowns-11003747/",
+    "https://indianexpress.com/article/explained/south-india-population-control-faster-reasons-north-comparison-11004197/",
+    "https://indianexpress.com/article/explained/explained-law/mother-guardian-minor-property-muslim-personal-law-gujarat-hc-11003133/"
   ],
-  "updated_at": "2026-12-14T08:20:29.183471+00:00"
+  "updated_at": "2026-12-14T08:22:18.512235+00:00"
 }
