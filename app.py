@@ -1,7 +1,7 @@
 import json, os
 from datetime import date
 from io import BytesIO
-from flask import Flask, jsonify, send_file, abort
+from flask import Flask, jsonify, send_file, render_template_string
 from reportlab.lib.pagesizes import A4
 from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer
 from reportlab.lib.styles import getSampleStyleSheet
@@ -16,16 +16,14 @@ def load_digest():
         with open(DATA_FILE, "r", encoding="utf-8") as f:
             return json.load(f)
     except (FileNotFoundError, json.JSONDecodeError):
-        return {
-            "date": date.today().isoformat(),
-            "title": "NDA Daily Current Affairs",
-            "intro": "Your first edition will appear after the daily news workflow runs.",
-            "items": [], "mcqs": [], "sources": [], "updated_at": None
-        }
+        return {"date": date.today().isoformat(), "title": "NDA Daily Current Affairs",
+                "intro": "Your first edition will appear after the daily news workflow runs.",
+                "items": [], "mcqs": [], "sources": [], "updated_at": None}
 
 @app.route("/")
 def home():
-    return send_file(os.path.join(BASE_DIR, "index.html"))
+    with open(os.path.join(BASE_DIR, "index.html"), encoding="utf-8") as f:
+        return render_template_string(f.read(), digest=load_digest())
 
 @app.route("/style.css")
 def stylesheet():
@@ -42,32 +40,24 @@ def download_pdf():
     doc = SimpleDocTemplate(buf, pagesize=A4, rightMargin=16*mm, leftMargin=16*mm,
                             topMargin=15*mm, bottomMargin=15*mm)
     styles = getSampleStyleSheet()
-    story = [
-        Paragraph("NDA DAILY CURRENT AFFAIRS", styles["Title"]),
-        Paragraph("Date: " + str(digest.get("date", "")), styles["Heading2"]),
-        Paragraph(str(digest.get("intro", "")), styles["BodyText"]), Spacer(1, 8)
-    ]
+    story = [Paragraph("NDA DAILY CURRENT AFFAIRS", styles["Title"]),
+             Paragraph("Date: " + str(digest.get("date", "")), styles["Heading2"]),
+             Paragraph(str(digest.get("intro", "")), styles["BodyText"]), Spacer(1, 8)]
     for i, item in enumerate(digest.get("items", []), 1):
-        story.extend([
-            Paragraph(f"{i}. {item.get('headline_en','')}", styles["Heading2"]),
-            Paragraph("English: " + str(item.get("summary_en", "")), styles["BodyText"]),
-            Paragraph("NDA Exam Point: " + str(item.get("exam_point", "")), styles["BodyText"]),
-            Spacer(1, 7)
-        ])
+        story += [Paragraph(f"{i}. {item.get('headline_en','')}", styles["Heading2"]),
+                  Paragraph("English: " + str(item.get("summary_en", "")), styles["BodyText"]),
+                  Paragraph("NDA Exam Point: " + str(item.get("exam_point", "")), styles["BodyText"]),
+                  Spacer(1, 7)]
     if digest.get("mcqs"):
         story.append(Paragraph("DAILY NDA PRACTICE MCQs", styles["Heading1"]))
         for i, q in enumerate(digest["mcqs"], 1):
-            story.extend([
-                Paragraph(f"{i}. {q.get('question_en','')}", styles["BodyText"]),
-                Paragraph(" | ".join(map(str, q.get("options", []))), styles["BodyText"]),
-                Paragraph("Answer: " + str(q.get("answer", "")), styles["BodyText"]),
-                Paragraph(str(q.get("explanation", "")), styles["BodyText"]),
-                Spacer(1, 5)
-            ])
+            story += [Paragraph(f"{i}. {q.get('question_en','')}", styles["BodyText"]),
+                      Paragraph(" | ".join(map(str, q.get("options", []))), styles["BodyText"]),
+                      Paragraph("Answer: " + str(q.get("answer", "")), styles["BodyText"]),
+                      Paragraph(str(q.get("explanation", "")), styles["BodyText"]), Spacer(1, 5)]
     doc.build(story)
     buf.seek(0)
-    return send_file(buf, as_attachment=True,
-                     download_name=f"NDA_Current_Affairs_{digest.get('date','today')}.pdf",
+    return send_file(buf, as_attachment=True, download_name="NDA_Current_Affairs.pdf",
                      mimetype="application/pdf")
 
 if __name__ == "__main__":
