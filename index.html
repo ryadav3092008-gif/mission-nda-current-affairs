@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NDA Daily Current Affairs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header class="top"><div class="brand"><span class="crest">✦</span><div><b>MISSION NDA</b><small>DAILY CURRENT AFFAIRS</small></div></div><div class="topright"><span class="live">● DAILY EDITION</span><a class="download" href="/download.pdf">↓ Download PDF</a></div></header>
+<main>
+<section class="hero"><div><p class="eyebrow">YOUR DAILY EDGE · NDA / UPSC FOUNDATION</p><h1>Know Today.<br><em>Lead Tomorrow.</em></h1><p class="sub">Verified current affairs, explained in English + Hindi, with exam-focused takeaways.</p></div><div class="datebox"><span>EDITION</span><strong>{{ digest.get('date','Awaiting first edition') }}</strong><small>Updated: {{ (digest.get('updated_at') or 'Daily at 8 AM IST')[:16].replace('T',' ') }}</small></div></section>
+<nav class="tabs"><a href="#today">Today’s Notes</a><a href="#quiz">Daily Quiz</a><a href="#sources">Sources</a></nav>
+<section id="today"><div class="sectionhead"><div><p class="eyebrow">THE DAILY BRIEFING</p><h2>Current Affairs Notes</h2></div><span class="count">{{ digest.get('items',[])|length }} STORIES</span></div>
+<p class="intro">{{ digest.get('intro','Your first verified digest will appear after the daily generator runs.') }}</p>
+{% if not digest.get('items') %}<div class="empty"><div class="emptyicon">✧</div><h3>Your first edition is getting ready</h3><p>Once the daily news workflow is configured and run, verified bilingual notes will appear here automatically.</p></div>{% endif %}
+<div class="cards">{% for item in digest.get('items',[]) %}
+<article class="news">
+<div class="newsmeta"><span>{{ item.get('category','CURRENT AFFAIRS')|upper }}</span><span class="priority {{ item.get('priority','Should Know')|lower|replace(' ','-') }}">{{ item.get('priority','Should Know') }}</span></div>
+{% if item.get('image_url') %}<img class="newsimg" src="{{ item.get('image_url') }}" alt="News image" loading="lazy" onerror="this.style.display='none'">{% endif %}
+<h3>{{ item.get('headline_en','') }}</h3><p>{{ item.get('summary_en','') }}</p><div class="hindi"><b>हिंदी में समझें</b><p>{{ item.get('summary_hi','') }}</p></div>
+<div class="exam"><b>🎯 NDA Exam Point</b><p>{{ item.get('exam_point','') }}</p></div>
+{% if item.get('source_url') %}<a class="source" href="{{ item.get('source_url') }}" target="_blank" rel="noopener">Read original source ↗</a>{% endif %}
+</article>{% endfor %}</div></section>
+<section id="quiz" class="quizsection"><div class="sectionhead"><div><p class="eyebrow">TEST YOUR RETENTION</p><h2>Daily NDA Quiz</h2></div><span class="count">{{ digest.get('mcqs',[])|length }} QUESTIONS</span></div>
+{% for q in digest.get('mcqs',[]) %}<article class="question" data-answer="{{ q.get('answer','') }}"><b>Q{{ loop.index }}. {{ q.get('question_en','') }}</b><p class="hindiq">{{ q.get('question_hi','') }}</p><div class="options">{% for opt in q.get('options',[]) %}<button class="option" onclick="choose(this, {{ loop.index0 }})">{{ "ABCD"[loop.index0] }}. {{ opt }}</button>{% endfor %}</div><div class="feedback" hidden><b></b><p>{{ q.get('explanation','') }}</p></div></article>{% endfor %}
+{% if not digest.get('mcqs') %}<div class="empty compact">Daily MCQs will appear with the first edition.</div>{% endif %}</section>
+<section id="sources" class="sources"><p class="eyebrow">TRANSPARENCY FIRST</p><h2>Source Desk</h2><p>Stories should link to original reporting or official releases. Always open the source for full context.</p><div class="sourcechips">{% for s in digest.get('sources',[]) %}<a href="{{ s }}" target="_blank" rel="noopener">Verified source ↗</a>{% endfor %}</div></section>
+</main><footer><b>MISSION NDA</b><span>Study smart. Verify facts. Stay consistent.</span><small>For learning and exam preparation. Always verify important updates with the linked original source.</small></footer>
+<script>
+function choose(btn, idx){
+ const card=btn.closest('.question'); if(card.dataset.done) return;
+ const options=[...card.querySelectorAll('.option')]; const answer=card.dataset.answer;
+ const chosen=btn.textContent.replace(/^[A-D]\\. /,'').trim();
+ const fb=card.querySelector('.feedback'); const ok=chosen===answer;
+ options.forEach(o=>{o.disabled=true; if(o.textContent.replace(/^[A-D]\\. /,'').trim()===answer)o.classList.add('correct')});
+ if(!ok) btn.classList.add('wrong');
+ fb.hidden=false; fb.querySelector('b').textContent=ok?'Correct!':'Correct answer: '+answer;
+ card.dataset.done='1';
+}
+</script></body></html>
