@@ -12,7 +12,11 @@ FEEDS = [
     ("The Hindu National", "https://www.thehindu.com/news/national/feeder/default.rss"),
     ("Indian Express Explained", "https://indianexpress.com/section/explained/feed/"),
     ("Reuters World", "https://feeds.reuters.com/Reuters/worldNews"),
-    ("Olympics", "https://olympics.com/en/news/rss")
+    ("Olympics", "https://olympics.com/en/news/rss"),
+    ("Google News India", "https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en"),
+    ("Google News World", "https://news.google.com/rss/headlines/section/world?hl=en-IN&gl=IN&ceid=IN:en"),
+    ("Google News Defence", "https://news.google.com/rss/search?q=India+defence+OR+military&hl=en-IN&gl=IN&ceid=IN:en"),
+    ("Google News Science", "https://news.google.com/rss/search?q=India+science+OR+space+OR+ISRO&hl=en-IN&gl=IN&ceid=IN:en")
 ]
 MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
 API_URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
@@ -68,18 +72,18 @@ def call_gemini(raw):
     prompt = f"""
 You are an accurate NDA (India National Defence Academy) current-affairs editor.
 Use ONLY the supplied news records. Never invent facts, dates, names, numbers, quotes or links.
-If a record lacks enough detail, omit it. Prefer official PIB/ISRO/defence sources.
-Select up to 10 high-value stories published on exactly {TARGET_DATE} (India time), across national,
-international, defence, science/space, sports, awards/appointments and government schemes.
-Avoid duplicate stories and low-value celebrity/entertainment news.
-For each story, source_url MUST be copied exactly from one supplied record URL. Never create a URL.
+Select up to 12 genuinely important, exam-relevant stories published on exactly {TARGET_DATE} (India time).
+Prioritise India national affairs, government decisions/schemes, defence/security, international relations,
+science/space, economy, environment, sports, awards and appointments.
+Exclude routine local crime, celebrity news, routine court disputes, anniversaries without current significance,
+opinion-only pieces and stories with insufficient factual detail.
+Aim for source diversity: do not select more than 3 stories from one publisher if alternatives exist.
+Do not invent a source or claim independent verification. Each source_url MUST be copied exactly from a supplied record.
 Return ONLY valid JSON with keys: date, title, intro, items, mcqs, sources.
-Each item: headline_en, summary_en (2-3 clear sentences), summary_hi (accurate simple Hindi),
+Each item: headline_en, summary_en (2-3 factual sentences), summary_hi (accurate simple Hindi),
 exam_point (one concise NDA-relevant fact), category, priority (Must Know/Should Know/Low Priority),
-source_name, source_url, image_url (only if an image URL exists in supplied record; otherwise empty).
-Create 10 MCQs from the selected stories, each with question_en, question_hi, options (exactly 4 strings),
-answer (exact option text), explanation_en (brief factual English explanation), explanation_hi (brief accurate Hindi explanation).
-Questions must be answerable from the selected stories; do not label them as PYQs.
+source_name, source_url, image_url (empty unless a valid image URL is actually supplied).
+Set mcqs to an empty array []. Daily news quality and reliable source links are the priority; do not spend tokens creating quizzes.
 Set date to exactly {TARGET_DATE}. Do not use today's date.
 News records:
 {json.dumps(raw, ensure_ascii=False)}
@@ -88,7 +92,7 @@ News records:
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {
             "temperature": 0.2,
-            "maxOutputTokens": 8192,
+            "maxOutputTokens": 6144,
             "responseMimeType": "application/json"
         }
     }
