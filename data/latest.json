@@ -1,81 +1,70 @@
 {
-  "date": "2026-12-15",
-  "title": "India National Defence Academy Current Affairs - 2026-12-15",
-  "intro": "Daily curated current affairs for NDA aspirants covering international agreements, defence updates, space achievements, and economic policies based on official news reports from December 15, 2026.",
+  "date": "2026-12-17",
+  "title": "NDA Current Affairs Bulletin - 17 December 2026",
+  "intro": "Daily defense, national security, science, and international relations updates curated for National Defence Academy aspirants based strictly on government and verified news sources for 17 December 2026.",
   "items": [
     {
-      "headline_en": "India and European Union to Sign Major Free Trade Agreement during PM Modi's Brussels Visit",
-      "summary_en": "Prime Minister Narendra Modi arrived in Brussels following his US visit to conclude a landmark free trade agreement with the European Union. The proposed trade deal aims to slash tariffs on nearly 99 percent of Indian exports, opening up a massive two-billion-strong consumer market. Both sides are also expected to conclude the Bilateral Investment Treaty shortly.",
-      "summary_hi": "प्रधानमंत्री नरेंद्र मोदी ने अपने अमेरिकी दौरे के बाद ब्रसेल्स का दौरा किया, जहां यूरोपीय संघ के साथ एक ऐतिहासिक मुक्त व्यापार समझौते को अंतिम रूप दिया जाना है। इस समझौते से भारतीय निर्यात के 99 प्रतिशत हिस्से पर शुल्क कम होने की उम्मीद है।",
-      "exam_point": "The India-EU Free Trade Agreement targets slashing tariffs on 99% of Indian exports.",
-      "category": "International Relations",
-      "priority": "Must Know",
-      "source_name": "Google News India",
-      "source_url": "",
-      "image_url": ""
-    },
-    {
-      "headline_en": "PM Modi Proposes Clean Energy and Critical Mineral Initiatives at G20 Summit in Miami",
-      "summary_en": "Prime Minister Narendra Modi addressed the G20 Summit in Miami, emphasizing energy security, fossil fuels, and artificial intelligence. He proposed new G20 initiatives focused on clean cooking fuels and critical minerals, while inviting global participation in India's expanding nuclear sector.",
-      "summary_hi": "प्रधानमंत्री नरेंद्र मोदी ने मियामी में जी20 शिखर सम्मेलन को संबोधित किया, जिसमें ऊर्जा सुरक्षा और कृत्रिम बुद्धिमत्ता पर जोर दिया गया। उन्होंने स्वच्छ खाना पकाने के ईंधन और महत्वपूर्ण खनिजों के लिए नई जी20 पहलों का प्रस्ताव रखा।",
-      "exam_point": "At the Miami G20 Summit, PM Modi proposed initiatives for clean cooking fuels and critical minerals.",
-      "category": "International Relations",
-      "priority": "Must Know",
-      "source_name": "Google News India",
-      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0llZ0lnMm5EVXJ1Z1NUZzFTU2hKdVFjbXp3dTQ5SG1tdEhId1BoTktyY19Zc3pxNW9hcVFseEpjemRfRWdpcnJPc0g4QW40NDlXbHYtQzYtVTQwODh4NGZDMDdoV1FPRWQ5Sjdsb2owd2U4TnpqZ0htVVNXdFROTWxVRWNSLXVpSk5tT3JBQ3JRS21MTmJYZFkwVkthQUNoWUt6c3ln?oc=5",
-      "image_url": ""
-    },
-    {
-      "headline_en": "India, Australia, and Canada Agree on Trilateral Action Plan for AI and Semiconductors",
-      "summary_en": "On the sidelines of the G20 meetings in Miami, India hosted the first ACITI Leaders’ Summit involving Australia and Canada. Prime Minister Narendra Modi, along with counterparts, agreed on a concrete action plan to deepen cooperation in artificial intelligence, chip design, and semiconductor supply chains.",
-      "summary_hi": "मियामी में जी20 बैठकों के दौरान, भारत ने ऑस्ट्रेलिया और कनाडा के साथ मिलकर पहले ACITI नेताओं के शिखर सम्मेलन की मेजबानी की। नेताओं ने कृत्रिम बुद्धिमत्ता और सेमीकंडक्टर सहयोग को गहरा करने के लिए एक कार्ययोजना पर सहमति व्यक्त की।",
-      "exam_point": "The ACITI trilateral platform unites India, Australia, and Canada to boost AI and semiconductor cooperation.",
-      "category": "Science and Technology",
-      "priority": "Should Know",
-      "source_name": "Google News India",
-      "source_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQSlo2UU00dlh5cGxYamI5ZWtHMWJNVTlJRWpOVmJIRlBIY0V3QmNmdURXWnR5ZS1ldDU0dUViZnc5ZVZUZUVIU3g2NFlXejF1Z3ZkVHQ0Q1AwV2VFYlFoU3NXVUtRYW5KUk5qRTgzUHpYM1FwQVdZZW1DU2N3UEJ1NDZRQ25qQVlNY2d3WkRXR190ZnN1N0o4QTdFdFJqOEVXekxTdXVrbjBvem12U0pKdEJWQVB1R0NKenFOS2k0Zm5obmdydFdSdHFtb2dtY3VKMHEwbEJjM2lrWTFvSEJOR1FNbjBJeXNmeGhVS2c4ODkwSHhpV0lKOHNhajg1Tk55a2xYdHZ1Yw?oc=5",
-      "image_url": ""
-    },
-    {
-      "headline_en": "Defence Minister Rajnath Singh Releases Album of 20 Military Martial Tunes Based on Indian Ragas",
-      "summary_en": "Union Defence Minister Rajnath Singh officially released a special audio album featuring 20 military martial tunes composed using traditional Indian classical ragas. The initiative aims to blend indigenous cultural heritage with military traditions across the armed forces.",
-      "summary_hi": "केंद्रीय रक्षा मंत्री राजनाथ सिंह ने पारंपरिक भारतीय शास्त्रीय रागों पर आधारित 20 सैन्य मार्शलों धुनों वाला एक विशेष ऑडियो एल्बम जारी किया है।",
-      "exam_point": "Defence Minister Rajnath Singh released 20 military martial tunes based on Indian classical ragas.",
+      "headline_en": "Indian Army Unveils 'PRATHAM': First Sovereign Military AI Model",
+      "summary_en": "The Indian Army has officially unveiled 'Pratham', its first sovereign foundational military language model. Built entirely with domestic technology, the 10-billion-parameter AI model is designed to operate securely without internet connectivity.",
+      "summary_hi": "भारतीय सेना ने अपना पहला संप्रभु सैन्य भाषा मॉडल 'प्रथम' लॉन्च किया है। यह 10-अरब पैरामीटर वाला AI मॉडल बिना इंटरनेट के सुरक्षित रूप से काम करने के लिए डिज़ाइन किया गया है।",
+      "exam_point": "Pratham is India's first sovereign foundational military AI model developed for the Army, operating without internet connectivity.",
       "category": "Defence",
       "priority": "Must Know",
-      "source_name": "Google News Defence",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeFlLbmMyaXJ3WlNhLVJpSWdwcEZ6S3FHUXN2LWlMTDRjMkkyYzhGclJzaE5DT1JiYkVVdXE5U2lReFVVZzRYM25JRW5WSmZkNTNzbnBfWUhpdkJKbnB3dnJrcmVLZURrMDNjNi1GaHBxd3Y4RnJxbjJoUm9qSUlGa2lVeGpoaWptTTJSU2V4WUNvRkZ4MWx5VlNSNTVoY3JBM0ZabDV1WllnZGF2SmNvc2RR?oc=5",
+      "source_name": "Bharat Shakti",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcWNWYjB3dFN4bW1Sd3lYTHVWUEN1TW9EYmtldXVsdUJjZWVrbGVmUFhkZW5ubWdxdGZRTG1OdFhIa1l6ZEZBdkI0ckVyS3VHalJJMkpUclVGRld1TWFEMG9qNUktb3c3N21UdU1TckVOcFRMaHBDN3RabWJnMUlsMWhnQTdDbXQ1OEIxOUpxd2hkQTky?oc=5",
       "image_url": ""
     },
     {
-      "headline_en": "Private Investment in India's Space Sector Rises Six-Fold, Says Minister Jitendra Singh",
-      "summary_en": "Union Minister Jitendra Singh announced that private sector investments in India's space industry have surged by six times over the past five to six years. The growth is attributed to progressive space policy reforms and the emergence of private deep-tech startups collaborating with ISRO.",
-      "summary_hi": "केंद्रीय मंत्री जितेंद्र सिंह ने घोषणा की कि पिछले पांच से छह वर्षों में भारत के अंतरिक्ष उद्योग में निजी क्षेत्र के निवेश में छह गुना वृद्धि हुई है।",
-      "exam_point": "Private investment in India's space sector has increased by six-fold over recent years following policy reforms.",
-      "category": "Science and Space",
-      "priority": "Should Know",
-      "source_name": "Google News Science",
-      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNHVyQkl3T1hqZTYxVnZjYmdVbVhxc2hEWXV5WlFoWUNCRzJnd3pWSkY2TTNZV1RDd0RjSlRTTHhNU244MF9aeXA1OEJQRFVIckhZa3BfTWx5WDIzeFNWT3pDRGdJMkU4UTJneER0YXZ0UDJBN2lqRXlLdGtBQWRMeEpCQWhPMDMwOWg5cUpmWGg2UlFPcmVFZklIeVNIMFZnTXhDd0VfbTRBSUs5blhnM2NFSTRvSzdKX1E?oc=5",
+      "headline_en": "ISRO Conducts Key Parachute Tests for Gaganyaan Mission",
+      "summary_en": "ISRO has successfully conducted key parachute system tests as part of preparations for the Gaganyaan human spaceflight mission. The space agency has scheduled the first crewed flight to take place around 2027.",
+      "summary_hi": "इसरो ने गगनयान मानव अंतरिक्ष उड़ान मिशन के तहत महत्वपूर्ण पैराशूट प्रणाली परीक्षण सफलतापूर्वक पूरे कर लिए हैं। इस पहले मानव मिशन के 2027 में लॉन्च होने की संभावना है।",
+      "exam_point": "Gaganyaan is India's flagship human spaceflight mission with test flights leading up to crewed missions targeted around 2027.",
+      "category": "Science & Space",
+      "priority": "Must Know",
+      "source_name": "NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTXVKRWZ2bFduUXZ0MHRSUmFOVkZCY0t4MmNXdHBGMHo5eXRVcnA4T2FtbTBxS2tsRnB1aGZ6QzdxSzkzaWpodWpQS0lOWDBXYTNVeEM4NGk4OGlibGMtYk1oUjdZQ0NBQTJTY2ZiWDlHdXZORGRkX1I1MjBkVTUxSUJhRzFMUEdtdVN6azZiZ2RQaTZWOGZhb2FXcTA4amdHS1dRancyTWh1c3ZzSUh1Ti1nZHJwakpQT3VPT0hFZ9IBxwFBVV95cUxOY0M0MURkeldwRHFvMWlmaTBSSHRqLVpPS1laNThZaHgxb2s3VklBc1plNmJsUDhpbDdGa2luc3piUE5fbE5lTElUekQybF9xVHI5Uy04V21NYXp3cFcwZWl2NHBxdFl4QkR6LTlYS2poamtULVdrWjFRR3NZX0hKcDZCanUtRnE0WXNsSVNaNXJRWjFwQjlfekU1dGVIN2VqV25PWThBSkZ5S0pwUWdWNmZqSEhIYjhhT2MxXzdqRmViaXdnZmhV?oc=5",
       "image_url": ""
     },
     {
-      "headline_en": "ISRO Satellite Spots New Weather System Building Up in Indian Ocean Following Twin Cyclones",
-      "summary_en": "Following recent twin cyclones, ISRO earth observation satellites have detected a new weather disturbance building up over the Indian Ocean. Meteorological agencies are closely monitoring the system for potential intensification and coastal impact advisories.",
-      "summary_hi": "हालिया जुड़वां चक्रवातों के बाद, इसरो के उपग्रहों ने हिंद महासागर में एक नई मौसमी हलचल का पता लगाया है, जिस पर मौसम विभाग नजर रख रहा है।",
-      "exam_point": "ISRO satellites play a crucial role in tracking developing weather systems and oceanic disturbances in the Indian Ocean.",
-      "category": "Science and Space",
+      "headline_en": "Prime Minister Modi Meets Ukraine's President Zelenskiy in Brussels",
+      "summary_en": "Prime Minister Narendra Modi met Ukrainian President Volodymyr Zelenskiy in Brussels on the sidelines of international engagements. Both leaders discussed ways to restore peace and mitigate the impact of the ongoing conflict on global trade and the economy.",
+      "summary_hi": "प्रधानमंत्री नरेंद्र मोदी ने ब्रसेल्स में यूक्रेनी राष्ट्रपति वोलोडिमिर ज़ेलेंस्की से मुलाकात की। नेताओं ने वैश्विक अर्थव्यवस्था पर संघर्ष के प्रभाव और शांति प्रयासों पर चर्चा की।",
+      "exam_point": "PM Modi held bilateral talks with Ukraine's President Zelenskiy in Brussels focusing on peace efforts and trade stability.",
+      "category": "International Relations",
       "priority": "Should Know",
-      "source_name": "Google News Science",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUzBqZUJVdi1Mamo2UjIyWXRPWmV6Z0RrWlZHQXd1YzhoTVRGa1FsQnNJSktpeW1TZDZJS0QxaTlFZTdDeVRremZTV3NvLWc0a2dzQ1l1SmpoXy1DclNGWnBpTGJ3UjJQa0tseHlRbW1BU0pkTDVjQXBGTkotNDF1Q2tYQmp4OUdDZjBieFQxeUNsYmRTMEtFaEFOZw?oc=5",
+      "image_url": ""
+    },
+    {
+      "headline_en": "Reliance and ONGC Videsh Join Hands for Venezuelan Oilfield Project",
+      "summary_en": "Indian firms Reliance Industries and ONGC Videsh have partnered with international energy companies to develop major oilfields in Venezuela. The initiative aims to scale up oil production significantly in the South American nation.",
+      "summary_hi": "भारतीय कंपनियों रिलायंस इंडस्ट्रीज और ओएनजीसी विदेश ने वेनेजुएला में तेल क्षेत्रों के विकास के लिए अंतरराष्ट्रीय भागीदारों के साथ हाथ मिलाया है।",
+      "exam_point": "Reliance Industries and ONGC Videsh are collaborating on strategic energy and oilfield development projects in Venezuela.",
+      "category": "Economy",
+      "priority": "Should Know",
+      "source_name": "Forbes",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbVBQb0ZtWkpVdzRNNWFsT2p3RHlJeWYxUU0yeXZyZ040YV9IaEtfR09JVUxTblo1ZElvYUM3eG8zSHVJQUo4Q0M3eUhLTUtlQUpEWHJUOWY3TWFkSXRoZk9nWk9OWFlZYURZbGJfS0xna0xJNGNDU3gycjJfSmp6bG5PZi1tbDUxMkNjOF9Xc092RE1acGNYVjBCaWFtQ0hYWVkxRE9PWm9vUjQzb2FFeTd0M19iYndNRlV1TTl2NUItWnZPcDF1OTdiWG9JZw?oc=5",
+      "image_url": ""
+    },
+    {
+      "headline_en": "EU Foreign Policy Chief Calls for Deeper EU-India Defense Ties",
+      "summary_en": "European Union Foreign Policy Chief Kallas urged closer security cooperation between the EU and India. The diplomatic push aims to counter coercive power politics and strengthen multilateral defense frameworks.",
+      "summary_hi": "यूरोपीय संघ की विदेश नीति प्रमुख कैल्लास ने सहयोगात्मक शक्ति की राजनीति का मुकाबला करने के लिए भारत और ईयू के बीच गहरे रक्षा संबंधों का आह्वान किया है।",
+      "exam_point": "EU leadership has emphasized deepening strategic and defense partnerships with India against coercive geopolitical actions.",
+      "category": "Defence",
+      "priority": "Should Know",
+      "source_name": "The Economic Times",
       "source_url": "",
       "image_url": ""
     }
   ],
   "mcqs": [],
   "sources": [
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0llZ0lnMm5EVXJ1Z1NUZzFTU2hKdVFjbXp3dTQ5SG1tdEhId1BoTktyY19Zc3pxNW9hcVFseEpjemRfRWdpcnJPc0g4QW40NDlXbHYtQzYtVTQwODh4NGZDMDdoV1FPRWQ5Sjdsb2owd2U4TnpqZ0htVVNXdFROTWxVRWNSLXVpSk5tT3JBQ3JRS21MTmJYZFkwVkthQUNoWUt6c3ln?oc=5",
-    "https://news.google.com/rss/articles/CBMihwJBVV95cUxQSlo2UU00dlh5cGxYamI5ZWtHMWJNVTlJRWpOVmJIRlBIY0V3QmNmdURXWnR5ZS1ldDU0dUViZnc5ZVZUZUVIU3g2NFlXejF1Z3ZkVHQ0Q1AwV2VFYlFoU3NXVUtRYW5KUk5qRTgzUHpYM1FwQVdZZW1DU2N3UEJ1NDZRQ25qQVlNY2d3WkRXR190ZnN1N0o4QTdFdFJqOEVXekxTdXVrbjBvem12U0pKdEJWQVB1R0NKenFOS2k0Zm5obmdydFdSdHFtb2dtY3VKMHEwbEJjM2lrWTFvSEJOR1FNbjBJeXNmeGhVS2c4ODkwSHhpV0lKOHNhajg1Tk55a2xYdHZ1Yw?oc=5",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeFlLbmMyaXJ3WlNhLVJpSWdwcEZ6S3FHUXN2LWlMTDRjMkkyYzhGclJzaE5DT1JiYkVVdXE5U2lReFVVZzRYM25JRW5WSmZkNTNzbnBfWUhpdkJKbnB3dnJrcmVLZURrMDNjNi1GaHBxd3Y4RnJxbjJoUm9qSUlGa2lVeGpoaWptTTJSU2V4WUNvRkZ4MWx5VlNSNTVoY3JBM0ZabDV1WllnZGF2SmNvc2RR?oc=5",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNHVyQkl3T1hqZTYxVnZjYmdVbVhxc2hEWXV5WlFoWUNCRzJnd3pWSkY2TTNZV1RDd0RjSlRTTHhNU244MF9aeXA1OEJQRFVIckhZa3BfTWx5WDIzeFNWT3pDRGdJMkU4UTJneER0YXZ0UDJBN2lqRXlLdGtBQWRMeEpCQWhPMDMwOWg5cUpmWGg2UlFPcmVFZklIeVNIMFZnTXhDd0VfbTRBSUs5blhnM2NFSTRvSzdKX1E?oc=5"
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcWNWYjB3dFN4bW1Sd3lYTHVWUEN1TW9EYmtldXVsdUJjZWVrbGVmUFhkZW5ubWdxdGZRTG1OdFhIa1l6ZEZBdkI0ckVyS3VHalJJMkpUclVGRld1TWFEMG9qNUktb3c3N21UdU1TckVOcFRMaHBDN3RabWJnMUlsMWhnQTdDbXQ1OEIxOUpxd2hkQTky?oc=5",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTXVKRWZ2bFduUXZ0MHRSUmFOVkZCY0t4MmNXdHBGMHo5eXRVcnA4T2FtbTBxS2tsRnB1aGZ6QzdxSzkzaWpodWpQS0lOWDBXYTNVeEM4NGk4OGlibGMtYk1oUjdZQ0NBQTJTY2ZiWDlHdXZORGRkX1I1MjBkVTUxSUJhRzFMUEdtdVN6azZiZ2RQaTZWOGZhb2FXcTA4amdHS1dRancyTWh1c3ZzSUh1Ti1nZHJwakpQT3VPT0hFZ9IBxwFBVV95cUxOY0M0MURkeldwRHFvMWlmaTBSSHRqLVpPS1laNThZaHgxb2s3VklBc1plNmJsUDhpbDdGa2luc3piUE5fbE5lTElUekQybF9xVHI5Uy04V21NYXp3cFcwZWl2NHBxdFl4QkR6LTlYS2poamtULVdrWjFRR3NZX0hKcDZCanUtRnE0WXNsSVNaNXJRWjFwQjlfekU1dGVIN2VqV25PWThBSkZ5S0pwUWdWNmZqSEhIYjhhT2MxXzdqRmViaXdnZmhV?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUzBqZUJVdi1Mamo2UjIyWXRPWmV6Z0RrWlZHQXd1YzhoTVRGa1FsQnNJSktpeW1TZDZJS0QxaTlFZTdDeVRremZTV3NvLWc0a2dzQ1l1SmpoXy1DclNGWnBpTGJ3UjJQa0tseHlRbW1BU0pkTDVjQXBGTkotNDF1Q2tYQmp4OUdDZjBieFQxeUNsYmRTMEtFaEFOZw?oc=5",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbVBQb0ZtWkpVdzRNNWFsT2p3RHlJeWYxUU0yeXZyZ040YV9IaEtfR09JVUxTblo1ZElvYUM3eG8zSHVJQUo4Q0M3eUhLTUtlQUpEWHJUOWY3TWFkSXRoZk9nWk9OWFlZYURZbGJfS0xna0xJNGNDU3gycjJfSmp6bG5PZi1tbDUxMkNjOF9Xc092RE1acGNYVjBCaWFtQ0hYWVkxRE9PWm9vUjQzb2FFeTd0M19iYndNRlV1TTl2NUItWnZPcDF1OTdiWG9JZw?oc=5"
   ],
-  "updated_at": "2026-12-16T03:10:02.113846+00:00"
+  "updated_at": "2026-12-18T03:15:48.870670+00:00"
 }
